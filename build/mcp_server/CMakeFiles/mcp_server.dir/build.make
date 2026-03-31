@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/ubuntu/ai/mcp
+CMAKE_SOURCE_DIR = /home/shirley/share/mcp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/ubuntu/ai/mcp/build
+CMAKE_BINARY_DIR = /home/shirley/share/mcp/build
 
 # Include any dependencies generated for this target.
 include mcp_server/CMakeFiles/mcp_server.dir/depend.make
@@ -70,88 +70,88 @@ include mcp_server/CMakeFiles/mcp_server.dir/progress.make
 include mcp_server/CMakeFiles/mcp_server.dir/flags.make
 
 mcp_server/CMakeFiles/mcp_server.dir/src/main.cpp.o: mcp_server/CMakeFiles/mcp_server.dir/flags.make
-mcp_server/CMakeFiles/mcp_server.dir/src/main.cpp.o: /home/ubuntu/ai/mcp/mcp_server/src/main.cpp
+mcp_server/CMakeFiles/mcp_server.dir/src/main.cpp.o: /home/shirley/share/mcp/mcp_server/src/main.cpp
 mcp_server/CMakeFiles/mcp_server.dir/src/main.cpp.o: mcp_server/CMakeFiles/mcp_server.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object mcp_server/CMakeFiles/mcp_server.dir/src/main.cpp.o"
-	cd /home/ubuntu/ai/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_server/CMakeFiles/mcp_server.dir/src/main.cpp.o -MF CMakeFiles/mcp_server.dir/src/main.cpp.o.d -o CMakeFiles/mcp_server.dir/src/main.cpp.o -c /home/ubuntu/ai/mcp/mcp_server/src/main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object mcp_server/CMakeFiles/mcp_server.dir/src/main.cpp.o"
+	cd /home/shirley/share/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_server/CMakeFiles/mcp_server.dir/src/main.cpp.o -MF CMakeFiles/mcp_server.dir/src/main.cpp.o.d -o CMakeFiles/mcp_server.dir/src/main.cpp.o -c /home/shirley/share/mcp/mcp_server/src/main.cpp
 
 mcp_server/CMakeFiles/mcp_server.dir/src/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/mcp_server.dir/src/main.cpp.i"
-	cd /home/ubuntu/ai/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ubuntu/ai/mcp/mcp_server/src/main.cpp > CMakeFiles/mcp_server.dir/src/main.cpp.i
+	cd /home/shirley/share/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/shirley/share/mcp/mcp_server/src/main.cpp > CMakeFiles/mcp_server.dir/src/main.cpp.i
 
 mcp_server/CMakeFiles/mcp_server.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/mcp_server.dir/src/main.cpp.s"
-	cd /home/ubuntu/ai/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/ai/mcp/mcp_server/src/main.cpp -o CMakeFiles/mcp_server.dir/src/main.cpp.s
+	cd /home/shirley/share/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/shirley/share/mcp/mcp_server/src/main.cpp -o CMakeFiles/mcp_server.dir/src/main.cpp.s
 
 mcp_server/CMakeFiles/mcp_server.dir/src/server/Server.cpp.o: mcp_server/CMakeFiles/mcp_server.dir/flags.make
-mcp_server/CMakeFiles/mcp_server.dir/src/server/Server.cpp.o: /home/ubuntu/ai/mcp/mcp_server/src/server/Server.cpp
+mcp_server/CMakeFiles/mcp_server.dir/src/server/Server.cpp.o: /home/shirley/share/mcp/mcp_server/src/server/Server.cpp
 mcp_server/CMakeFiles/mcp_server.dir/src/server/Server.cpp.o: mcp_server/CMakeFiles/mcp_server.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object mcp_server/CMakeFiles/mcp_server.dir/src/server/Server.cpp.o"
-	cd /home/ubuntu/ai/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_server/CMakeFiles/mcp_server.dir/src/server/Server.cpp.o -MF CMakeFiles/mcp_server.dir/src/server/Server.cpp.o.d -o CMakeFiles/mcp_server.dir/src/server/Server.cpp.o -c /home/ubuntu/ai/mcp/mcp_server/src/server/Server.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object mcp_server/CMakeFiles/mcp_server.dir/src/server/Server.cpp.o"
+	cd /home/shirley/share/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_server/CMakeFiles/mcp_server.dir/src/server/Server.cpp.o -MF CMakeFiles/mcp_server.dir/src/server/Server.cpp.o.d -o CMakeFiles/mcp_server.dir/src/server/Server.cpp.o -c /home/shirley/share/mcp/mcp_server/src/server/Server.cpp
 
 mcp_server/CMakeFiles/mcp_server.dir/src/server/Server.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/mcp_server.dir/src/server/Server.cpp.i"
-	cd /home/ubuntu/ai/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ubuntu/ai/mcp/mcp_server/src/server/Server.cpp > CMakeFiles/mcp_server.dir/src/server/Server.cpp.i
+	cd /home/shirley/share/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/shirley/share/mcp/mcp_server/src/server/Server.cpp > CMakeFiles/mcp_server.dir/src/server/Server.cpp.i
 
 mcp_server/CMakeFiles/mcp_server.dir/src/server/Server.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/mcp_server.dir/src/server/Server.cpp.s"
-	cd /home/ubuntu/ai/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/ai/mcp/mcp_server/src/server/Server.cpp -o CMakeFiles/mcp_server.dir/src/server/Server.cpp.s
+	cd /home/shirley/share/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/shirley/share/mcp/mcp_server/src/server/Server.cpp -o CMakeFiles/mcp_server.dir/src/server/Server.cpp.s
 
 mcp_server/CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.o: mcp_server/CMakeFiles/mcp_server.dir/flags.make
-mcp_server/CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.o: /home/ubuntu/ai/mcp/mcp_server/src/transport/StdioTransport.cpp
+mcp_server/CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.o: /home/shirley/share/mcp/mcp_server/src/transport/StdioTransport.cpp
 mcp_server/CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.o: mcp_server/CMakeFiles/mcp_server.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object mcp_server/CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.o"
-	cd /home/ubuntu/ai/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_server/CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.o -MF CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.o.d -o CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.o -c /home/ubuntu/ai/mcp/mcp_server/src/transport/StdioTransport.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object mcp_server/CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.o"
+	cd /home/shirley/share/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_server/CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.o -MF CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.o.d -o CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.o -c /home/shirley/share/mcp/mcp_server/src/transport/StdioTransport.cpp
 
 mcp_server/CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.i"
-	cd /home/ubuntu/ai/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ubuntu/ai/mcp/mcp_server/src/transport/StdioTransport.cpp > CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.i
+	cd /home/shirley/share/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/shirley/share/mcp/mcp_server/src/transport/StdioTransport.cpp > CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.i
 
 mcp_server/CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.s"
-	cd /home/ubuntu/ai/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/ai/mcp/mcp_server/src/transport/StdioTransport.cpp -o CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.s
+	cd /home/shirley/share/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/shirley/share/mcp/mcp_server/src/transport/StdioTransport.cpp -o CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.s
 
 mcp_server/CMakeFiles/mcp_server.dir/src/transport/HttpStreamTransport.cpp.o: mcp_server/CMakeFiles/mcp_server.dir/flags.make
-mcp_server/CMakeFiles/mcp_server.dir/src/transport/HttpStreamTransport.cpp.o: /home/ubuntu/ai/mcp/mcp_server/src/transport/HttpStreamTransport.cpp
+mcp_server/CMakeFiles/mcp_server.dir/src/transport/HttpStreamTransport.cpp.o: /home/shirley/share/mcp/mcp_server/src/transport/HttpStreamTransport.cpp
 mcp_server/CMakeFiles/mcp_server.dir/src/transport/HttpStreamTransport.cpp.o: mcp_server/CMakeFiles/mcp_server.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object mcp_server/CMakeFiles/mcp_server.dir/src/transport/HttpStreamTransport.cpp.o"
-	cd /home/ubuntu/ai/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_server/CMakeFiles/mcp_server.dir/src/transport/HttpStreamTransport.cpp.o -MF CMakeFiles/mcp_server.dir/src/transport/HttpStreamTransport.cpp.o.d -o CMakeFiles/mcp_server.dir/src/transport/HttpStreamTransport.cpp.o -c /home/ubuntu/ai/mcp/mcp_server/src/transport/HttpStreamTransport.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object mcp_server/CMakeFiles/mcp_server.dir/src/transport/HttpStreamTransport.cpp.o"
+	cd /home/shirley/share/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_server/CMakeFiles/mcp_server.dir/src/transport/HttpStreamTransport.cpp.o -MF CMakeFiles/mcp_server.dir/src/transport/HttpStreamTransport.cpp.o.d -o CMakeFiles/mcp_server.dir/src/transport/HttpStreamTransport.cpp.o -c /home/shirley/share/mcp/mcp_server/src/transport/HttpStreamTransport.cpp
 
 mcp_server/CMakeFiles/mcp_server.dir/src/transport/HttpStreamTransport.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/mcp_server.dir/src/transport/HttpStreamTransport.cpp.i"
-	cd /home/ubuntu/ai/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ubuntu/ai/mcp/mcp_server/src/transport/HttpStreamTransport.cpp > CMakeFiles/mcp_server.dir/src/transport/HttpStreamTransport.cpp.i
+	cd /home/shirley/share/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/shirley/share/mcp/mcp_server/src/transport/HttpStreamTransport.cpp > CMakeFiles/mcp_server.dir/src/transport/HttpStreamTransport.cpp.i
 
 mcp_server/CMakeFiles/mcp_server.dir/src/transport/HttpStreamTransport.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/mcp_server.dir/src/transport/HttpStreamTransport.cpp.s"
-	cd /home/ubuntu/ai/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/ai/mcp/mcp_server/src/transport/HttpStreamTransport.cpp -o CMakeFiles/mcp_server.dir/src/transport/HttpStreamTransport.cpp.s
+	cd /home/shirley/share/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/shirley/share/mcp/mcp_server/src/transport/HttpStreamTransport.cpp -o CMakeFiles/mcp_server.dir/src/transport/HttpStreamTransport.cpp.s
 
 mcp_server/CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.o: mcp_server/CMakeFiles/mcp_server.dir/flags.make
-mcp_server/CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.o: /home/ubuntu/ai/mcp/mcp_server/src/transport/SseTransport.cpp
+mcp_server/CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.o: /home/shirley/share/mcp/mcp_server/src/transport/SseTransport.cpp
 mcp_server/CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.o: mcp_server/CMakeFiles/mcp_server.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object mcp_server/CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.o"
-	cd /home/ubuntu/ai/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_server/CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.o -MF CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.o.d -o CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.o -c /home/ubuntu/ai/mcp/mcp_server/src/transport/SseTransport.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object mcp_server/CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.o"
+	cd /home/shirley/share/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_server/CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.o -MF CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.o.d -o CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.o -c /home/shirley/share/mcp/mcp_server/src/transport/SseTransport.cpp
 
 mcp_server/CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.i"
-	cd /home/ubuntu/ai/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ubuntu/ai/mcp/mcp_server/src/transport/SseTransport.cpp > CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.i
+	cd /home/shirley/share/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/shirley/share/mcp/mcp_server/src/transport/SseTransport.cpp > CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.i
 
 mcp_server/CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.s"
-	cd /home/ubuntu/ai/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/ai/mcp/mcp_server/src/transport/SseTransport.cpp -o CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.s
+	cd /home/shirley/share/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/shirley/share/mcp/mcp_server/src/transport/SseTransport.cpp -o CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.s
 
 mcp_server/CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.o: mcp_server/CMakeFiles/mcp_server.dir/flags.make
-mcp_server/CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.o: /home/ubuntu/ai/mcp/mcp_server/src/loader/PluginsLoader.cpp
+mcp_server/CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.o: /home/shirley/share/mcp/mcp_server/src/loader/PluginsLoader.cpp
 mcp_server/CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.o: mcp_server/CMakeFiles/mcp_server.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object mcp_server/CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.o"
-	cd /home/ubuntu/ai/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_server/CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.o -MF CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.o.d -o CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.o -c /home/ubuntu/ai/mcp/mcp_server/src/loader/PluginsLoader.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object mcp_server/CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.o"
+	cd /home/shirley/share/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_server/CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.o -MF CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.o.d -o CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.o -c /home/shirley/share/mcp/mcp_server/src/loader/PluginsLoader.cpp
 
 mcp_server/CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.i"
-	cd /home/ubuntu/ai/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ubuntu/ai/mcp/mcp_server/src/loader/PluginsLoader.cpp > CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.i
+	cd /home/shirley/share/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/shirley/share/mcp/mcp_server/src/loader/PluginsLoader.cpp > CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.i
 
 mcp_server/CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.s"
-	cd /home/ubuntu/ai/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/ai/mcp/mcp_server/src/loader/PluginsLoader.cpp -o CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.s
+	cd /home/shirley/share/mcp/build/mcp_server && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/shirley/share/mcp/mcp_server/src/loader/PluginsLoader.cpp -o CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.s
 
 # Object files for target mcp_server
 mcp_server_OBJECTS = \
@@ -173,18 +173,18 @@ mcp_server/mcp_server: mcp_server/CMakeFiles/mcp_server.dir/src/transport/SseTra
 mcp_server/mcp_server: mcp_server/CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.o
 mcp_server/mcp_server: mcp_server/CMakeFiles/mcp_server.dir/build.make
 mcp_server/mcp_server: mcp_server/CMakeFiles/mcp_server.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Linking CXX executable mcp_server"
-	cd /home/ubuntu/ai/mcp/build/mcp_server && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/mcp_server.dir/link.txt --verbose=$(VERBOSE)
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Linking CXX executable mcp_server"
+	cd /home/shirley/share/mcp/build/mcp_server && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/mcp_server.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
 mcp_server/CMakeFiles/mcp_server.dir/build: mcp_server/mcp_server
 .PHONY : mcp_server/CMakeFiles/mcp_server.dir/build
 
 mcp_server/CMakeFiles/mcp_server.dir/clean:
-	cd /home/ubuntu/ai/mcp/build/mcp_server && $(CMAKE_COMMAND) -P CMakeFiles/mcp_server.dir/cmake_clean.cmake
+	cd /home/shirley/share/mcp/build/mcp_server && $(CMAKE_COMMAND) -P CMakeFiles/mcp_server.dir/cmake_clean.cmake
 .PHONY : mcp_server/CMakeFiles/mcp_server.dir/clean
 
 mcp_server/CMakeFiles/mcp_server.dir/depend:
-	cd /home/ubuntu/ai/mcp/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/ubuntu/ai/mcp /home/ubuntu/ai/mcp/mcp_server /home/ubuntu/ai/mcp/build /home/ubuntu/ai/mcp/build/mcp_server /home/ubuntu/ai/mcp/build/mcp_server/CMakeFiles/mcp_server.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/shirley/share/mcp/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/shirley/share/mcp /home/shirley/share/mcp/mcp_server /home/shirley/share/mcp/build /home/shirley/share/mcp/build/mcp_server /home/shirley/share/mcp/build/mcp_server/CMakeFiles/mcp_server.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : mcp_server/CMakeFiles/mcp_server.dir/depend
 

@@ -1,5 +1,5 @@
 mcp_server/plugins/sleep/CMakeFiles/sleep.dir/Sleep.cpp.o: \
- /home/ubuntu/ai/mcp/mcp_server/plugins/sleep/Sleep.cpp \
+ /home/shirley/share/mcp/mcp_server/plugins/sleep/Sleep.cpp \
  /usr/include/stdc-predef.h /usr/include/c++/13/thread \
  /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
@@ -192,8 +192,8 @@ mcp_server/plugins/sleep/CMakeFiles/sleep.dir/Sleep.cpp.o: \
  /usr/include/c++/13/bits/this_thread_sleep.h \
  /usr/include/x86_64-linux-gnu/sys/time.h /usr/include/semaphore.h \
  /usr/include/x86_64-linux-gnu/bits/semaphore.h \
- /home/ubuntu/ai/mcp/mcp_server/src/interface/PluginAPI.h \
- /home/ubuntu/ai/mcp/mcp_server/include/json.hpp \
+ /home/shirley/share/mcp/mcp_server/src/interface/PluginAPI.h \
+ /home/shirley/share/mcp/mcp_server/include/json.hpp \
  /usr/include/c++/13/algorithm /usr/include/c++/13/bits/stl_algo.h \
  /usr/include/c++/13/bits/algorithmfwd.h \
  /usr/include/c++/13/bits/stl_heap.h \

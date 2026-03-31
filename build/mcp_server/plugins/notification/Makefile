@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/ubuntu/ai/mcp
+CMAKE_SOURCE_DIR = /home/shirley/share/mcp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/ubuntu/ai/mcp/build
+CMAKE_BINARY_DIR = /home/shirley/share/mcp/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -132,14 +132,14 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	cd /home/ubuntu/ai/mcp/build && $(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles /home/ubuntu/ai/mcp/build/mcp_server/plugins/notification//CMakeFiles/progress.marks
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/plugins/notification/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles 0
+	cd /home/shirley/share/mcp/build && $(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles /home/shirley/share/mcp/build/mcp_server/plugins/notification//CMakeFiles/progress.marks
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/plugins/notification/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/plugins/notification/clean
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/plugins/notification/clean
 .PHONY : clean
 
 # The main clean target
@@ -148,22 +148,22 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/plugins/notification/preinstall
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/plugins/notification/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/plugins/notification/preinstall
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/plugins/notification/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /home/ubuntu/ai/mcp/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /home/shirley/share/mcp/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 mcp_server/plugins/notification/CMakeFiles/notification.dir/rule:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/plugins/notification/CMakeFiles/notification.dir/rule
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/plugins/notification/CMakeFiles/notification.dir/rule
 .PHONY : mcp_server/plugins/notification/CMakeFiles/notification.dir/rule
 
 # Convenience name for target.
@@ -172,7 +172,7 @@ notification: mcp_server/plugins/notification/CMakeFiles/notification.dir/rule
 
 # fast build rule for target.
 notification/fast:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/plugins/notification/CMakeFiles/notification.dir/build.make mcp_server/plugins/notification/CMakeFiles/notification.dir/build
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/plugins/notification/CMakeFiles/notification.dir/build.make mcp_server/plugins/notification/CMakeFiles/notification.dir/build
 .PHONY : notification/fast
 
 Notification.o: Notification.cpp.o
@@ -180,7 +180,7 @@ Notification.o: Notification.cpp.o
 
 # target to build an object file
 Notification.cpp.o:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/plugins/notification/CMakeFiles/notification.dir/build.make mcp_server/plugins/notification/CMakeFiles/notification.dir/Notification.cpp.o
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/plugins/notification/CMakeFiles/notification.dir/build.make mcp_server/plugins/notification/CMakeFiles/notification.dir/Notification.cpp.o
 .PHONY : Notification.cpp.o
 
 Notification.i: Notification.cpp.i
@@ -188,7 +188,7 @@ Notification.i: Notification.cpp.i
 
 # target to preprocess a source file
 Notification.cpp.i:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/plugins/notification/CMakeFiles/notification.dir/build.make mcp_server/plugins/notification/CMakeFiles/notification.dir/Notification.cpp.i
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/plugins/notification/CMakeFiles/notification.dir/build.make mcp_server/plugins/notification/CMakeFiles/notification.dir/Notification.cpp.i
 .PHONY : Notification.cpp.i
 
 Notification.s: Notification.cpp.s
@@ -196,7 +196,7 @@ Notification.s: Notification.cpp.s
 
 # target to generate assembly for a file
 Notification.cpp.s:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/plugins/notification/CMakeFiles/notification.dir/build.make mcp_server/plugins/notification/CMakeFiles/notification.dir/Notification.cpp.s
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/plugins/notification/CMakeFiles/notification.dir/build.make mcp_server/plugins/notification/CMakeFiles/notification.dir/Notification.cpp.s
 .PHONY : Notification.cpp.s
 
 # Help Target
@@ -226,6 +226,6 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /home/ubuntu/ai/mcp/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /home/shirley/share/mcp/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

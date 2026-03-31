@@ -1,0 +1,22 @@
+2026-03-01 13-49-37.315 [Info] (main)  __  __  _____ _____        _____ ______ _______      ________ _____  
+2026-03-01 13-49-37.315 [Info] (main) |  \/  |/ ____|  __ \      / ____|  ____|  __ \ \    / /  ____|  __ \ 
+2026-03-01 13-49-37.315 [Info] (main) | \  / | |    | |__) |____| (___ | |__  | |__) \ \  / /| |__  | |__) |
+2026-03-01 13-49-37.315 [Info] (main) | |\/| | |    |  ___/______\___ \|  __| |  _  / \ \/ / |  __| |  _  / 
+2026-03-01 13-49-37.315 [Info] (main) | |  | | |____| |          ____) | |____| | \ \  \  /  | |____| | \ \ 
+2026-03-01 13-49-37.315 [Info] (main) |_|  |_|\_____|_|         |_____/|______|_|  \_\  \/   |______|_|  \_\
+2026-03-01 13-49-37.315 [Info] (main) Starting mcp-server v0.7.0 (transport: stdio v0.2) on port: 0
+2026-03-01 13-49-37.315 [Info] (main) Press Ctrl+C to exit.
+2026-03-01 13-49-37.316 [Info] (LoadPlugin) 日志文件: ./logs/mcp-server_2026-03-01T05-49-37.logLoaded plugin: weather-tools v1.0.0
+2026-03-01 13-49-37.316 [Info] (LoadPlugin) Loaded plugin: notification-tools v1.0.0
+2026-03-01 13-49-37.316 [Info] (LoadPlugin) Loaded plugin: code-review v1.0.0
+2026-03-01 13-49-37.316 [Info] (LoadPlugin) Loaded plugin: calculator-tools v1.0.0
+2026-03-01 13-49-37.317 [Info] (LoadPlugin) Loaded plugin: sleep-tools v1.0.0
+2026-03-01 13-49-37.317 [Info] (LoadPlugin) Loaded plugin: bacio-quote v1.0.0
+2026-03-01 13-49-37.317 [Info] (main) Successfully loaded plugins
+2026-03-01 13-49-37.317 [Info] (WriterLoop) Writer thread started.
+2026-03-01 13-49-38.698 [Info] (Stop) Stopping server...
+2026-03-01 13-49-38.698 [Info] (Stop) Stopping transport...
+2026-03-01 13-49-38.698 [Info] (Stop) Transport stopped.
+2026-03-01 13-49-38.698 [Info] (WriterLoop) Writer thread stopped.
+2026-03-01 13-49-38.698 [Info] (Stop) Writer thread joined.
+2026-03-01 13-49-38.698 [Info] (Stop) Server stopped.

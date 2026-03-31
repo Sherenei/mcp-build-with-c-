@@ -1,7 +1,7 @@
 mcp_server/CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.o: \
- /home/ubuntu/ai/mcp/mcp_server/src/loader/PluginsLoader.cpp \
+ /home/shirley/share/mcp/mcp_server/src/loader/PluginsLoader.cpp \
  /usr/include/stdc-predef.h \
- /home/ubuntu/ai/mcp/mcp_server/src/loader/PluginsLoader.h \
+ /home/shirley/share/mcp/mcp_server/src/loader/PluginsLoader.h \
  /usr/include/dlfcn.h /usr/include/features.h \
  /usr/include/features-time64.h \
  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
@@ -227,7 +227,7 @@ mcp_server/CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.o: \
  /usr/include/c++/13/bits/uniform_int_dist.h \
  /usr/include/c++/13/bits/ranges_algo.h \
  /usr/include/c++/13/pstl/glue_algorithm_defs.h \
- /home/ubuntu/ai/mcp/mcp_server/libs_tier_01/aixlog-1.5.0/include/aixlog.hpp \
+ /home/shirley/share/mcp/mcp_server/libs_tier_01/aixlog-1.5.0/include/aixlog.hpp \
  /usr/include/c++/13/chrono /usr/include/c++/13/bits/chrono_io.h \
  /usr/include/c++/13/format /usr/include/c++/13/array \
  /usr/include/c++/13/charconv /usr/include/c++/13/optional \
@@ -256,4 +256,4 @@ mcp_server/CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.o: \
  /usr/include/x86_64-linux-gnu/bits/semaphore.h /usr/include/syslog.h \
  /usr/include/x86_64-linux-gnu/sys/syslog.h \
  /usr/include/x86_64-linux-gnu/bits/syslog-path.h \
- /home/ubuntu/ai/mcp/mcp_server/src/interface/PluginAPI.h
+ /home/shirley/share/mcp/mcp_server/src/interface/PluginAPI.h

@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/ubuntu/ai/mcp
+CMAKE_SOURCE_DIR = /home/shirley/share/mcp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/ubuntu/ai/mcp/build
+CMAKE_BINARY_DIR = /home/shirley/share/mcp/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -132,14 +132,14 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	cd /home/ubuntu/ai/mcp/build && $(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles /home/ubuntu/ai/mcp/build/mcp_server//CMakeFiles/progress.marks
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles 0
+	cd /home/shirley/share/mcp/build && $(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles /home/shirley/share/mcp/build/mcp_server//CMakeFiles/progress.marks
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/clean
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/clean
 .PHONY : clean
 
 # The main clean target
@@ -148,22 +148,22 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/preinstall
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/preinstall
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /home/ubuntu/ai/mcp/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /home/shirley/share/mcp/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 mcp_server/CMakeFiles/mcp_server.dir/rule:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/CMakeFiles/mcp_server.dir/rule
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/CMakeFiles/mcp_server.dir/rule
 .PHONY : mcp_server/CMakeFiles/mcp_server.dir/rule
 
 # Convenience name for target.
@@ -172,7 +172,7 @@ mcp_server: mcp_server/CMakeFiles/mcp_server.dir/rule
 
 # fast build rule for target.
 mcp_server/fast:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/build
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/build
 .PHONY : mcp_server/fast
 
 src/loader/PluginsLoader.o: src/loader/PluginsLoader.cpp.o
@@ -180,7 +180,7 @@ src/loader/PluginsLoader.o: src/loader/PluginsLoader.cpp.o
 
 # target to build an object file
 src/loader/PluginsLoader.cpp.o:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.o
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.o
 .PHONY : src/loader/PluginsLoader.cpp.o
 
 src/loader/PluginsLoader.i: src/loader/PluginsLoader.cpp.i
@@ -188,7 +188,7 @@ src/loader/PluginsLoader.i: src/loader/PluginsLoader.cpp.i
 
 # target to preprocess a source file
 src/loader/PluginsLoader.cpp.i:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.i
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.i
 .PHONY : src/loader/PluginsLoader.cpp.i
 
 src/loader/PluginsLoader.s: src/loader/PluginsLoader.cpp.s
@@ -196,7 +196,7 @@ src/loader/PluginsLoader.s: src/loader/PluginsLoader.cpp.s
 
 # target to generate assembly for a file
 src/loader/PluginsLoader.cpp.s:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.s
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/loader/PluginsLoader.cpp.s
 .PHONY : src/loader/PluginsLoader.cpp.s
 
 src/main.o: src/main.cpp.o
@@ -204,7 +204,7 @@ src/main.o: src/main.cpp.o
 
 # target to build an object file
 src/main.cpp.o:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/main.cpp.o
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/main.cpp.o
 .PHONY : src/main.cpp.o
 
 src/main.i: src/main.cpp.i
@@ -212,7 +212,7 @@ src/main.i: src/main.cpp.i
 
 # target to preprocess a source file
 src/main.cpp.i:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/main.cpp.i
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/main.cpp.i
 .PHONY : src/main.cpp.i
 
 src/main.s: src/main.cpp.s
@@ -220,7 +220,7 @@ src/main.s: src/main.cpp.s
 
 # target to generate assembly for a file
 src/main.cpp.s:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/main.cpp.s
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
 src/server/Server.o: src/server/Server.cpp.o
@@ -228,7 +228,7 @@ src/server/Server.o: src/server/Server.cpp.o
 
 # target to build an object file
 src/server/Server.cpp.o:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/server/Server.cpp.o
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/server/Server.cpp.o
 .PHONY : src/server/Server.cpp.o
 
 src/server/Server.i: src/server/Server.cpp.i
@@ -236,7 +236,7 @@ src/server/Server.i: src/server/Server.cpp.i
 
 # target to preprocess a source file
 src/server/Server.cpp.i:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/server/Server.cpp.i
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/server/Server.cpp.i
 .PHONY : src/server/Server.cpp.i
 
 src/server/Server.s: src/server/Server.cpp.s
@@ -244,7 +244,7 @@ src/server/Server.s: src/server/Server.cpp.s
 
 # target to generate assembly for a file
 src/server/Server.cpp.s:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/server/Server.cpp.s
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/server/Server.cpp.s
 .PHONY : src/server/Server.cpp.s
 
 src/transport/HttpStreamTransport.o: src/transport/HttpStreamTransport.cpp.o
@@ -252,7 +252,7 @@ src/transport/HttpStreamTransport.o: src/transport/HttpStreamTransport.cpp.o
 
 # target to build an object file
 src/transport/HttpStreamTransport.cpp.o:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/transport/HttpStreamTransport.cpp.o
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/transport/HttpStreamTransport.cpp.o
 .PHONY : src/transport/HttpStreamTransport.cpp.o
 
 src/transport/HttpStreamTransport.i: src/transport/HttpStreamTransport.cpp.i
@@ -260,7 +260,7 @@ src/transport/HttpStreamTransport.i: src/transport/HttpStreamTransport.cpp.i
 
 # target to preprocess a source file
 src/transport/HttpStreamTransport.cpp.i:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/transport/HttpStreamTransport.cpp.i
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/transport/HttpStreamTransport.cpp.i
 .PHONY : src/transport/HttpStreamTransport.cpp.i
 
 src/transport/HttpStreamTransport.s: src/transport/HttpStreamTransport.cpp.s
@@ -268,7 +268,7 @@ src/transport/HttpStreamTransport.s: src/transport/HttpStreamTransport.cpp.s
 
 # target to generate assembly for a file
 src/transport/HttpStreamTransport.cpp.s:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/transport/HttpStreamTransport.cpp.s
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/transport/HttpStreamTransport.cpp.s
 .PHONY : src/transport/HttpStreamTransport.cpp.s
 
 src/transport/SseTransport.o: src/transport/SseTransport.cpp.o
@@ -276,7 +276,7 @@ src/transport/SseTransport.o: src/transport/SseTransport.cpp.o
 
 # target to build an object file
 src/transport/SseTransport.cpp.o:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.o
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.o
 .PHONY : src/transport/SseTransport.cpp.o
 
 src/transport/SseTransport.i: src/transport/SseTransport.cpp.i
@@ -284,7 +284,7 @@ src/transport/SseTransport.i: src/transport/SseTransport.cpp.i
 
 # target to preprocess a source file
 src/transport/SseTransport.cpp.i:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.i
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.i
 .PHONY : src/transport/SseTransport.cpp.i
 
 src/transport/SseTransport.s: src/transport/SseTransport.cpp.s
@@ -292,7 +292,7 @@ src/transport/SseTransport.s: src/transport/SseTransport.cpp.s
 
 # target to generate assembly for a file
 src/transport/SseTransport.cpp.s:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.s
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.s
 .PHONY : src/transport/SseTransport.cpp.s
 
 src/transport/StdioTransport.o: src/transport/StdioTransport.cpp.o
@@ -300,7 +300,7 @@ src/transport/StdioTransport.o: src/transport/StdioTransport.cpp.o
 
 # target to build an object file
 src/transport/StdioTransport.cpp.o:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.o
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.o
 .PHONY : src/transport/StdioTransport.cpp.o
 
 src/transport/StdioTransport.i: src/transport/StdioTransport.cpp.i
@@ -308,7 +308,7 @@ src/transport/StdioTransport.i: src/transport/StdioTransport.cpp.i
 
 # target to preprocess a source file
 src/transport/StdioTransport.cpp.i:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.i
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.i
 .PHONY : src/transport/StdioTransport.cpp.i
 
 src/transport/StdioTransport.s: src/transport/StdioTransport.cpp.s
@@ -316,7 +316,7 @@ src/transport/StdioTransport.s: src/transport/StdioTransport.cpp.s
 
 # target to generate assembly for a file
 src/transport/StdioTransport.cpp.s:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.s
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.s
 .PHONY : src/transport/StdioTransport.cpp.s
 
 # Help Target
@@ -361,6 +361,6 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /home/ubuntu/ai/mcp/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /home/shirley/share/mcp/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

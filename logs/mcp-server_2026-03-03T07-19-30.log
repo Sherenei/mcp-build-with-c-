@@ -1,0 +1,16 @@
+2026-03-03 15-19-30.862 [Info] (main)  __  __  _____ _____        _____ ______ _______      ________ _____  
+2026-03-03 15-19-30.862 [Info] (main) |  \/  |/ ____|  __ \      / ____|  ____|  __ \ \    / /  ____|  __ \ 
+2026-03-03 15-19-30.862 [Info] (main) | \  / | |    | |__) |____| (___ | |__  | |__) \ \  / /| |__  | |__) |
+2026-03-03 15-19-30.862 [Info] (main) | |\/| | |    |  ___/______\___ \|  __| |  _  / \ \/ / |  __| |  _  / 
+2026-03-03 15-19-30.862 [Info] (main) | |  | | |____| |          ____) | |____| | \ \  \  /  | |____| | \ \ 
+2026-03-03 15-19-30.862 [Info] (main) |_|  |_|\_____|_|         |_____/|______|_|  \_\  \/   |______|_|  \_\
+2026-03-03 15-19-30.862 [Info] (main) Starting mcp-server v0.7.0 (transport: stdio v0.2) on port: 0
+2026-03-03 15-19-30.862 [Info] (main) Press Ctrl+C to exit.
+2026-03-03 15-19-30.863 [Error] (LoadPlugins) Error loading plugins: filesystem error: recursive directory iterator cannot open directory: No such file or directory [./plugins]
+2026-03-03 15-19-30.863 [Info] (WriterLoop) Writer thread started.
+2026-03-03 15-19-36.417 [Info] (Stop) Stopping server...
+2026-03-03 15-19-36.417 [Info] (Stop) Stopping transport...
+2026-03-03 15-19-36.417 [Info] (Stop) Transport stopped.
+2026-03-03 15-19-36.417 [Info] (WriterLoop) Writer thread stopped.
+2026-03-03 15-19-36.417 [Info] (Stop) Writer thread joined.
+2026-03-03 15-19-36.417 [Info] (Stop) Server stopped.

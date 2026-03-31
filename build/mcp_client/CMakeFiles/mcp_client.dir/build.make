@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/ubuntu/ai/mcp
+CMAKE_SOURCE_DIR = /home/shirley/share/mcp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/ubuntu/ai/mcp/build
+CMAKE_BINARY_DIR = /home/shirley/share/mcp/build
 
 # Include any dependencies generated for this target.
 include mcp_client/CMakeFiles/mcp_client.dir/depend.make
@@ -70,116 +70,116 @@ include mcp_client/CMakeFiles/mcp_client.dir/progress.make
 include mcp_client/CMakeFiles/mcp_client.dir/flags.make
 
 mcp_client/CMakeFiles/mcp_client.dir/src/mcp_client.cpp.o: mcp_client/CMakeFiles/mcp_client.dir/flags.make
-mcp_client/CMakeFiles/mcp_client.dir/src/mcp_client.cpp.o: /home/ubuntu/ai/mcp/mcp_client/src/mcp_client.cpp
+mcp_client/CMakeFiles/mcp_client.dir/src/mcp_client.cpp.o: /home/shirley/share/mcp/mcp_client/src/mcp_client.cpp
 mcp_client/CMakeFiles/mcp_client.dir/src/mcp_client.cpp.o: mcp_client/CMakeFiles/mcp_client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object mcp_client/CMakeFiles/mcp_client.dir/src/mcp_client.cpp.o"
-	cd /home/ubuntu/ai/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_client/CMakeFiles/mcp_client.dir/src/mcp_client.cpp.o -MF CMakeFiles/mcp_client.dir/src/mcp_client.cpp.o.d -o CMakeFiles/mcp_client.dir/src/mcp_client.cpp.o -c /home/ubuntu/ai/mcp/mcp_client/src/mcp_client.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object mcp_client/CMakeFiles/mcp_client.dir/src/mcp_client.cpp.o"
+	cd /home/shirley/share/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_client/CMakeFiles/mcp_client.dir/src/mcp_client.cpp.o -MF CMakeFiles/mcp_client.dir/src/mcp_client.cpp.o.d -o CMakeFiles/mcp_client.dir/src/mcp_client.cpp.o -c /home/shirley/share/mcp/mcp_client/src/mcp_client.cpp
 
 mcp_client/CMakeFiles/mcp_client.dir/src/mcp_client.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/mcp_client.dir/src/mcp_client.cpp.i"
-	cd /home/ubuntu/ai/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ubuntu/ai/mcp/mcp_client/src/mcp_client.cpp > CMakeFiles/mcp_client.dir/src/mcp_client.cpp.i
+	cd /home/shirley/share/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/shirley/share/mcp/mcp_client/src/mcp_client.cpp > CMakeFiles/mcp_client.dir/src/mcp_client.cpp.i
 
 mcp_client/CMakeFiles/mcp_client.dir/src/mcp_client.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/mcp_client.dir/src/mcp_client.cpp.s"
-	cd /home/ubuntu/ai/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/ai/mcp/mcp_client/src/mcp_client.cpp -o CMakeFiles/mcp_client.dir/src/mcp_client.cpp.s
+	cd /home/shirley/share/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/shirley/share/mcp/mcp_client/src/mcp_client.cpp -o CMakeFiles/mcp_client.dir/src/mcp_client.cpp.s
 
 mcp_client/CMakeFiles/mcp_client.dir/src/mcp_tool_manager.cpp.o: mcp_client/CMakeFiles/mcp_client.dir/flags.make
-mcp_client/CMakeFiles/mcp_client.dir/src/mcp_tool_manager.cpp.o: /home/ubuntu/ai/mcp/mcp_client/src/mcp_tool_manager.cpp
+mcp_client/CMakeFiles/mcp_client.dir/src/mcp_tool_manager.cpp.o: /home/shirley/share/mcp/mcp_client/src/mcp_tool_manager.cpp
 mcp_client/CMakeFiles/mcp_client.dir/src/mcp_tool_manager.cpp.o: mcp_client/CMakeFiles/mcp_client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object mcp_client/CMakeFiles/mcp_client.dir/src/mcp_tool_manager.cpp.o"
-	cd /home/ubuntu/ai/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_client/CMakeFiles/mcp_client.dir/src/mcp_tool_manager.cpp.o -MF CMakeFiles/mcp_client.dir/src/mcp_tool_manager.cpp.o.d -o CMakeFiles/mcp_client.dir/src/mcp_tool_manager.cpp.o -c /home/ubuntu/ai/mcp/mcp_client/src/mcp_tool_manager.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object mcp_client/CMakeFiles/mcp_client.dir/src/mcp_tool_manager.cpp.o"
+	cd /home/shirley/share/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_client/CMakeFiles/mcp_client.dir/src/mcp_tool_manager.cpp.o -MF CMakeFiles/mcp_client.dir/src/mcp_tool_manager.cpp.o.d -o CMakeFiles/mcp_client.dir/src/mcp_tool_manager.cpp.o -c /home/shirley/share/mcp/mcp_client/src/mcp_tool_manager.cpp
 
 mcp_client/CMakeFiles/mcp_client.dir/src/mcp_tool_manager.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/mcp_client.dir/src/mcp_tool_manager.cpp.i"
-	cd /home/ubuntu/ai/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ubuntu/ai/mcp/mcp_client/src/mcp_tool_manager.cpp > CMakeFiles/mcp_client.dir/src/mcp_tool_manager.cpp.i
+	cd /home/shirley/share/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/shirley/share/mcp/mcp_client/src/mcp_tool_manager.cpp > CMakeFiles/mcp_client.dir/src/mcp_tool_manager.cpp.i
 
 mcp_client/CMakeFiles/mcp_client.dir/src/mcp_tool_manager.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/mcp_client.dir/src/mcp_tool_manager.cpp.s"
-	cd /home/ubuntu/ai/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/ai/mcp/mcp_client/src/mcp_tool_manager.cpp -o CMakeFiles/mcp_client.dir/src/mcp_tool_manager.cpp.s
+	cd /home/shirley/share/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/shirley/share/mcp/mcp_client/src/mcp_tool_manager.cpp -o CMakeFiles/mcp_client.dir/src/mcp_tool_manager.cpp.s
 
 mcp_client/CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.o: mcp_client/CMakeFiles/mcp_client.dir/flags.make
-mcp_client/CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.o: /home/ubuntu/ai/mcp/mcp_client/src/mcp_agent_integration.cpp
+mcp_client/CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.o: /home/shirley/share/mcp/mcp_client/src/mcp_agent_integration.cpp
 mcp_client/CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.o: mcp_client/CMakeFiles/mcp_client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object mcp_client/CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.o"
-	cd /home/ubuntu/ai/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_client/CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.o -MF CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.o.d -o CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.o -c /home/ubuntu/ai/mcp/mcp_client/src/mcp_agent_integration.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object mcp_client/CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.o"
+	cd /home/shirley/share/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_client/CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.o -MF CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.o.d -o CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.o -c /home/shirley/share/mcp/mcp_client/src/mcp_agent_integration.cpp
 
 mcp_client/CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.i"
-	cd /home/ubuntu/ai/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ubuntu/ai/mcp/mcp_client/src/mcp_agent_integration.cpp > CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.i
+	cd /home/shirley/share/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/shirley/share/mcp/mcp_client/src/mcp_agent_integration.cpp > CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.i
 
 mcp_client/CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.s"
-	cd /home/ubuntu/ai/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/ai/mcp/mcp_client/src/mcp_agent_integration.cpp -o CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.s
+	cd /home/shirley/share/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/shirley/share/mcp/mcp_client/src/mcp_agent_integration.cpp -o CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.s
 
 mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_service.cpp.o: mcp_client/CMakeFiles/mcp_client.dir/flags.make
-mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_service.cpp.o: /home/ubuntu/ai/mcp/mcp_client/src/rag/embedding_service.cpp
+mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_service.cpp.o: /home/shirley/share/mcp/mcp_client/src/rag/embedding_service.cpp
 mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_service.cpp.o: mcp_client/CMakeFiles/mcp_client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_service.cpp.o"
-	cd /home/ubuntu/ai/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_service.cpp.o -MF CMakeFiles/mcp_client.dir/src/rag/embedding_service.cpp.o.d -o CMakeFiles/mcp_client.dir/src/rag/embedding_service.cpp.o -c /home/ubuntu/ai/mcp/mcp_client/src/rag/embedding_service.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_service.cpp.o"
+	cd /home/shirley/share/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_service.cpp.o -MF CMakeFiles/mcp_client.dir/src/rag/embedding_service.cpp.o.d -o CMakeFiles/mcp_client.dir/src/rag/embedding_service.cpp.o -c /home/shirley/share/mcp/mcp_client/src/rag/embedding_service.cpp
 
 mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_service.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/mcp_client.dir/src/rag/embedding_service.cpp.i"
-	cd /home/ubuntu/ai/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ubuntu/ai/mcp/mcp_client/src/rag/embedding_service.cpp > CMakeFiles/mcp_client.dir/src/rag/embedding_service.cpp.i
+	cd /home/shirley/share/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/shirley/share/mcp/mcp_client/src/rag/embedding_service.cpp > CMakeFiles/mcp_client.dir/src/rag/embedding_service.cpp.i
 
 mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_service.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/mcp_client.dir/src/rag/embedding_service.cpp.s"
-	cd /home/ubuntu/ai/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/ai/mcp/mcp_client/src/rag/embedding_service.cpp -o CMakeFiles/mcp_client.dir/src/rag/embedding_service.cpp.s
+	cd /home/shirley/share/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/shirley/share/mcp/mcp_client/src/rag/embedding_service.cpp -o CMakeFiles/mcp_client.dir/src/rag/embedding_service.cpp.s
 
 mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.o: mcp_client/CMakeFiles/mcp_client.dir/flags.make
-mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.o: /home/ubuntu/ai/mcp/mcp_client/src/rag/embedding_cache.cpp
+mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.o: /home/shirley/share/mcp/mcp_client/src/rag/embedding_cache.cpp
 mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.o: mcp_client/CMakeFiles/mcp_client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.o"
-	cd /home/ubuntu/ai/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.o -MF CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.o.d -o CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.o -c /home/ubuntu/ai/mcp/mcp_client/src/rag/embedding_cache.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.o"
+	cd /home/shirley/share/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.o -MF CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.o.d -o CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.o -c /home/shirley/share/mcp/mcp_client/src/rag/embedding_cache.cpp
 
 mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.i"
-	cd /home/ubuntu/ai/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ubuntu/ai/mcp/mcp_client/src/rag/embedding_cache.cpp > CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.i
+	cd /home/shirley/share/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/shirley/share/mcp/mcp_client/src/rag/embedding_cache.cpp > CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.i
 
 mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.s"
-	cd /home/ubuntu/ai/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/ai/mcp/mcp_client/src/rag/embedding_cache.cpp -o CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.s
+	cd /home/shirley/share/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/shirley/share/mcp/mcp_client/src/rag/embedding_cache.cpp -o CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.s
 
 mcp_client/CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.o: mcp_client/CMakeFiles/mcp_client.dir/flags.make
-mcp_client/CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.o: /home/ubuntu/ai/mcp/mcp_client/src/rag/vector_index.cpp
+mcp_client/CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.o: /home/shirley/share/mcp/mcp_client/src/rag/vector_index.cpp
 mcp_client/CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.o: mcp_client/CMakeFiles/mcp_client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object mcp_client/CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.o"
-	cd /home/ubuntu/ai/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_client/CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.o -MF CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.o.d -o CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.o -c /home/ubuntu/ai/mcp/mcp_client/src/rag/vector_index.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object mcp_client/CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.o"
+	cd /home/shirley/share/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_client/CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.o -MF CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.o.d -o CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.o -c /home/shirley/share/mcp/mcp_client/src/rag/vector_index.cpp
 
 mcp_client/CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.i"
-	cd /home/ubuntu/ai/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ubuntu/ai/mcp/mcp_client/src/rag/vector_index.cpp > CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.i
+	cd /home/shirley/share/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/shirley/share/mcp/mcp_client/src/rag/vector_index.cpp > CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.i
 
 mcp_client/CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.s"
-	cd /home/ubuntu/ai/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/ai/mcp/mcp_client/src/rag/vector_index.cpp -o CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.s
+	cd /home/shirley/share/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/shirley/share/mcp/mcp_client/src/rag/vector_index.cpp -o CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.s
 
 mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_retriever.cpp.o: mcp_client/CMakeFiles/mcp_client.dir/flags.make
-mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_retriever.cpp.o: /home/ubuntu/ai/mcp/mcp_client/src/rag/tool_retriever.cpp
+mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_retriever.cpp.o: /home/shirley/share/mcp/mcp_client/src/rag/tool_retriever.cpp
 mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_retriever.cpp.o: mcp_client/CMakeFiles/mcp_client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_retriever.cpp.o"
-	cd /home/ubuntu/ai/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_retriever.cpp.o -MF CMakeFiles/mcp_client.dir/src/rag/tool_retriever.cpp.o.d -o CMakeFiles/mcp_client.dir/src/rag/tool_retriever.cpp.o -c /home/ubuntu/ai/mcp/mcp_client/src/rag/tool_retriever.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_retriever.cpp.o"
+	cd /home/shirley/share/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_retriever.cpp.o -MF CMakeFiles/mcp_client.dir/src/rag/tool_retriever.cpp.o.d -o CMakeFiles/mcp_client.dir/src/rag/tool_retriever.cpp.o -c /home/shirley/share/mcp/mcp_client/src/rag/tool_retriever.cpp
 
 mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_retriever.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/mcp_client.dir/src/rag/tool_retriever.cpp.i"
-	cd /home/ubuntu/ai/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ubuntu/ai/mcp/mcp_client/src/rag/tool_retriever.cpp > CMakeFiles/mcp_client.dir/src/rag/tool_retriever.cpp.i
+	cd /home/shirley/share/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/shirley/share/mcp/mcp_client/src/rag/tool_retriever.cpp > CMakeFiles/mcp_client.dir/src/rag/tool_retriever.cpp.i
 
 mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_retriever.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/mcp_client.dir/src/rag/tool_retriever.cpp.s"
-	cd /home/ubuntu/ai/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/ai/mcp/mcp_client/src/rag/tool_retriever.cpp -o CMakeFiles/mcp_client.dir/src/rag/tool_retriever.cpp.s
+	cd /home/shirley/share/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/shirley/share/mcp/mcp_client/src/rag/tool_retriever.cpp -o CMakeFiles/mcp_client.dir/src/rag/tool_retriever.cpp.s
 
 mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.o: mcp_client/CMakeFiles/mcp_client.dir/flags.make
-mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.o: /home/ubuntu/ai/mcp/mcp_client/src/rag/tool_validator.cpp
+mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.o: /home/shirley/share/mcp/mcp_client/src/rag/tool_validator.cpp
 mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.o: mcp_client/CMakeFiles/mcp_client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.o"
-	cd /home/ubuntu/ai/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.o -MF CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.o.d -o CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.o -c /home/ubuntu/ai/mcp/mcp_client/src/rag/tool_validator.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.o"
+	cd /home/shirley/share/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.o -MF CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.o.d -o CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.o -c /home/shirley/share/mcp/mcp_client/src/rag/tool_validator.cpp
 
 mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.i"
-	cd /home/ubuntu/ai/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ubuntu/ai/mcp/mcp_client/src/rag/tool_validator.cpp > CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.i
+	cd /home/shirley/share/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/shirley/share/mcp/mcp_client/src/rag/tool_validator.cpp > CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.i
 
 mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.s"
-	cd /home/ubuntu/ai/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/ai/mcp/mcp_client/src/rag/tool_validator.cpp -o CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.s
+	cd /home/shirley/share/mcp/build/mcp_client && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/shirley/share/mcp/mcp_client/src/rag/tool_validator.cpp -o CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.s
 
 # Object files for target mcp_client
 mcp_client_OBJECTS = \
@@ -205,19 +205,19 @@ mcp_client/libmcp_client.a: mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_re
 mcp_client/libmcp_client.a: mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.o
 mcp_client/libmcp_client.a: mcp_client/CMakeFiles/mcp_client.dir/build.make
 mcp_client/libmcp_client.a: mcp_client/CMakeFiles/mcp_client.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Linking CXX static library libmcp_client.a"
-	cd /home/ubuntu/ai/mcp/build/mcp_client && $(CMAKE_COMMAND) -P CMakeFiles/mcp_client.dir/cmake_clean_target.cmake
-	cd /home/ubuntu/ai/mcp/build/mcp_client && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/mcp_client.dir/link.txt --verbose=$(VERBOSE)
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Linking CXX static library libmcp_client.a"
+	cd /home/shirley/share/mcp/build/mcp_client && $(CMAKE_COMMAND) -P CMakeFiles/mcp_client.dir/cmake_clean_target.cmake
+	cd /home/shirley/share/mcp/build/mcp_client && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/mcp_client.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
 mcp_client/CMakeFiles/mcp_client.dir/build: mcp_client/libmcp_client.a
 .PHONY : mcp_client/CMakeFiles/mcp_client.dir/build
 
 mcp_client/CMakeFiles/mcp_client.dir/clean:
-	cd /home/ubuntu/ai/mcp/build/mcp_client && $(CMAKE_COMMAND) -P CMakeFiles/mcp_client.dir/cmake_clean.cmake
+	cd /home/shirley/share/mcp/build/mcp_client && $(CMAKE_COMMAND) -P CMakeFiles/mcp_client.dir/cmake_clean.cmake
 .PHONY : mcp_client/CMakeFiles/mcp_client.dir/clean
 
 mcp_client/CMakeFiles/mcp_client.dir/depend:
-	cd /home/ubuntu/ai/mcp/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/ubuntu/ai/mcp /home/ubuntu/ai/mcp/mcp_client /home/ubuntu/ai/mcp/build /home/ubuntu/ai/mcp/build/mcp_client /home/ubuntu/ai/mcp/build/mcp_client/CMakeFiles/mcp_client.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/shirley/share/mcp/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/shirley/share/mcp /home/shirley/share/mcp/mcp_client /home/shirley/share/mcp/build /home/shirley/share/mcp/build/mcp_client /home/shirley/share/mcp/build/mcp_client/CMakeFiles/mcp_client.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : mcp_client/CMakeFiles/mcp_client.dir/depend
 

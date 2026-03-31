@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/ubuntu/ai/mcp
+CMAKE_SOURCE_DIR = /home/shirley/share/mcp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/ubuntu/ai/mcp/build
+CMAKE_BINARY_DIR = /home/shirley/share/mcp/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -132,14 +132,14 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	cd /home/ubuntu/ai/mcp/build && $(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles /home/ubuntu/ai/mcp/build/examples//CMakeFiles/progress.marks
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 examples/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles 0
+	cd /home/shirley/share/mcp/build && $(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles /home/shirley/share/mcp/build/examples//CMakeFiles/progress.marks
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 examples/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 examples/clean
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 examples/clean
 .PHONY : clean
 
 # The main clean target
@@ -148,22 +148,22 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 examples/preinstall
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 examples/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 examples/preinstall
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 examples/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /home/ubuntu/ai/mcp/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /home/shirley/share/mcp/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 examples/CMakeFiles/rag_mcp_example.dir/rule:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 examples/CMakeFiles/rag_mcp_example.dir/rule
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 examples/CMakeFiles/rag_mcp_example.dir/rule
 .PHONY : examples/CMakeFiles/rag_mcp_example.dir/rule
 
 # Convenience name for target.
@@ -172,7 +172,7 @@ rag_mcp_example: examples/CMakeFiles/rag_mcp_example.dir/rule
 
 # fast build rule for target.
 rag_mcp_example/fast:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f examples/CMakeFiles/rag_mcp_example.dir/build.make examples/CMakeFiles/rag_mcp_example.dir/build
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f examples/CMakeFiles/rag_mcp_example.dir/build.make examples/CMakeFiles/rag_mcp_example.dir/build
 .PHONY : rag_mcp_example/fast
 
 rag_mcp_example.o: rag_mcp_example.cpp.o
@@ -180,7 +180,7 @@ rag_mcp_example.o: rag_mcp_example.cpp.o
 
 # target to build an object file
 rag_mcp_example.cpp.o:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f examples/CMakeFiles/rag_mcp_example.dir/build.make examples/CMakeFiles/rag_mcp_example.dir/rag_mcp_example.cpp.o
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f examples/CMakeFiles/rag_mcp_example.dir/build.make examples/CMakeFiles/rag_mcp_example.dir/rag_mcp_example.cpp.o
 .PHONY : rag_mcp_example.cpp.o
 
 rag_mcp_example.i: rag_mcp_example.cpp.i
@@ -188,7 +188,7 @@ rag_mcp_example.i: rag_mcp_example.cpp.i
 
 # target to preprocess a source file
 rag_mcp_example.cpp.i:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f examples/CMakeFiles/rag_mcp_example.dir/build.make examples/CMakeFiles/rag_mcp_example.dir/rag_mcp_example.cpp.i
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f examples/CMakeFiles/rag_mcp_example.dir/build.make examples/CMakeFiles/rag_mcp_example.dir/rag_mcp_example.cpp.i
 .PHONY : rag_mcp_example.cpp.i
 
 rag_mcp_example.s: rag_mcp_example.cpp.s
@@ -196,7 +196,7 @@ rag_mcp_example.s: rag_mcp_example.cpp.s
 
 # target to generate assembly for a file
 rag_mcp_example.cpp.s:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f examples/CMakeFiles/rag_mcp_example.dir/build.make examples/CMakeFiles/rag_mcp_example.dir/rag_mcp_example.cpp.s
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f examples/CMakeFiles/rag_mcp_example.dir/build.make examples/CMakeFiles/rag_mcp_example.dir/rag_mcp_example.cpp.s
 .PHONY : rag_mcp_example.cpp.s
 
 # Help Target
@@ -226,6 +226,6 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /home/ubuntu/ai/mcp/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /home/shirley/share/mcp/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

@@ -1,8 +1,8 @@
 mcp_server/CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.o: \
- /home/ubuntu/ai/mcp/mcp_server/src/transport/SseTransport.cpp \
+ /home/shirley/share/mcp/mcp_server/src/transport/SseTransport.cpp \
  /usr/include/stdc-predef.h \
- /home/ubuntu/ai/mcp/mcp_server/src/transport/SseTransport.h \
- /home/ubuntu/ai/mcp/mcp_server/src/interface/ITransport.h \
+ /home/shirley/share/mcp/mcp_server/src/transport/SseTransport.h \
+ /home/shirley/share/mcp/mcp_server/src/interface/ITransport.h \
  /usr/include/c++/13/string /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
@@ -220,7 +220,7 @@ mcp_server/CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.o: \
  /usr/include/c++/13/bits/stl_bvector.h \
  /usr/include/c++/13/bits/vector.tcc /usr/include/c++/13/bits/stl_heap.h \
  /usr/include/c++/13/bits/stl_queue.h /usr/include/c++/13/thread \
- /home/ubuntu/ai/mcp/mcp_server/include/httplib.h \
+ /home/shirley/share/mcp/mcp_server/include/httplib.h \
  /usr/include/arpa/inet.h /usr/include/netinet/in.h \
  /usr/include/x86_64-linux-gnu/sys/socket.h \
  /usr/include/x86_64-linux-gnu/bits/types/struct_iovec.h \
@@ -363,19 +363,19 @@ mcp_server/CMakeFiles/mcp_server.dir/src/transport/SseTransport.cpp.o: \
  /usr/include/c++/13/unordered_set \
  /usr/include/c++/13/bits/unordered_set.h /usr/include/c++/13/utility \
  /usr/include/c++/13/bits/stl_relops.h \
- /home/ubuntu/ai/mcp/mcp_server/src/utils/SessionBuilder.h \
+ /home/shirley/share/mcp/mcp_server/src/utils/SessionBuilder.h \
  /usr/include/c++/13/chrono /usr/include/c++/13/bits/chrono_io.h \
  /usr/include/c++/13/format /usr/include/c++/13/charconv \
  /usr/include/c++/13/optional /usr/include/c++/13/span \
  /usr/include/c++/13/variant \
- /home/ubuntu/ai/mcp/mcp_server/libs_tier_01/aixlog-1.5.0/include/aixlog.hpp \
+ /home/shirley/share/mcp/mcp_server/libs_tier_01/aixlog-1.5.0/include/aixlog.hpp \
  /usr/include/c++/13/fstream \
  /usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h \
  /usr/include/c++/13/bits/fstream.tcc /usr/include/syslog.h \
  /usr/include/x86_64-linux-gnu/sys/syslog.h \
  /usr/include/x86_64-linux-gnu/bits/syslog-path.h \
- /home/ubuntu/ai/mcp/mcp_server/include/json.hpp \
+ /home/shirley/share/mcp/mcp_server/include/json.hpp \
  /usr/include/c++/13/iterator /usr/include/c++/13/bits/stream_iterator.h \
  /usr/include/c++/13/forward_list /usr/include/c++/13/bits/forward_list.h \
  /usr/include/c++/13/bits/forward_list.tcc /usr/include/c++/13/valarray \

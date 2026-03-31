@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/ubuntu/ai/mcp
+CMAKE_SOURCE_DIR = /home/shirley/share/mcp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/ubuntu/ai/mcp/build
+CMAKE_BINARY_DIR = /home/shirley/share/mcp/build
 
 # Include any dependencies generated for this target.
 include mcp_server/plugins/code-review/CMakeFiles/codereview.dir/depend.make
@@ -70,18 +70,18 @@ include mcp_server/plugins/code-review/CMakeFiles/codereview.dir/progress.make
 include mcp_server/plugins/code-review/CMakeFiles/codereview.dir/flags.make
 
 mcp_server/plugins/code-review/CMakeFiles/codereview.dir/CodeReview.cpp.o: mcp_server/plugins/code-review/CMakeFiles/codereview.dir/flags.make
-mcp_server/plugins/code-review/CMakeFiles/codereview.dir/CodeReview.cpp.o: /home/ubuntu/ai/mcp/mcp_server/plugins/code-review/CodeReview.cpp
+mcp_server/plugins/code-review/CMakeFiles/codereview.dir/CodeReview.cpp.o: /home/shirley/share/mcp/mcp_server/plugins/code-review/CodeReview.cpp
 mcp_server/plugins/code-review/CMakeFiles/codereview.dir/CodeReview.cpp.o: mcp_server/plugins/code-review/CMakeFiles/codereview.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object mcp_server/plugins/code-review/CMakeFiles/codereview.dir/CodeReview.cpp.o"
-	cd /home/ubuntu/ai/mcp/build/mcp_server/plugins/code-review && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_server/plugins/code-review/CMakeFiles/codereview.dir/CodeReview.cpp.o -MF CMakeFiles/codereview.dir/CodeReview.cpp.o.d -o CMakeFiles/codereview.dir/CodeReview.cpp.o -c /home/ubuntu/ai/mcp/mcp_server/plugins/code-review/CodeReview.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object mcp_server/plugins/code-review/CMakeFiles/codereview.dir/CodeReview.cpp.o"
+	cd /home/shirley/share/mcp/build/mcp_server/plugins/code-review && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_server/plugins/code-review/CMakeFiles/codereview.dir/CodeReview.cpp.o -MF CMakeFiles/codereview.dir/CodeReview.cpp.o.d -o CMakeFiles/codereview.dir/CodeReview.cpp.o -c /home/shirley/share/mcp/mcp_server/plugins/code-review/CodeReview.cpp
 
 mcp_server/plugins/code-review/CMakeFiles/codereview.dir/CodeReview.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/codereview.dir/CodeReview.cpp.i"
-	cd /home/ubuntu/ai/mcp/build/mcp_server/plugins/code-review && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ubuntu/ai/mcp/mcp_server/plugins/code-review/CodeReview.cpp > CMakeFiles/codereview.dir/CodeReview.cpp.i
+	cd /home/shirley/share/mcp/build/mcp_server/plugins/code-review && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/shirley/share/mcp/mcp_server/plugins/code-review/CodeReview.cpp > CMakeFiles/codereview.dir/CodeReview.cpp.i
 
 mcp_server/plugins/code-review/CMakeFiles/codereview.dir/CodeReview.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/codereview.dir/CodeReview.cpp.s"
-	cd /home/ubuntu/ai/mcp/build/mcp_server/plugins/code-review && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/ai/mcp/mcp_server/plugins/code-review/CodeReview.cpp -o CMakeFiles/codereview.dir/CodeReview.cpp.s
+	cd /home/shirley/share/mcp/build/mcp_server/plugins/code-review && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/shirley/share/mcp/mcp_server/plugins/code-review/CodeReview.cpp -o CMakeFiles/codereview.dir/CodeReview.cpp.s
 
 # Object files for target codereview
 codereview_OBJECTS = \
@@ -93,18 +93,18 @@ codereview_EXTERNAL_OBJECTS =
 mcp_server/plugins/code-review/libcodereview.so: mcp_server/plugins/code-review/CMakeFiles/codereview.dir/CodeReview.cpp.o
 mcp_server/plugins/code-review/libcodereview.so: mcp_server/plugins/code-review/CMakeFiles/codereview.dir/build.make
 mcp_server/plugins/code-review/libcodereview.so: mcp_server/plugins/code-review/CMakeFiles/codereview.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX shared library libcodereview.so"
-	cd /home/ubuntu/ai/mcp/build/mcp_server/plugins/code-review && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/codereview.dir/link.txt --verbose=$(VERBOSE)
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX shared library libcodereview.so"
+	cd /home/shirley/share/mcp/build/mcp_server/plugins/code-review && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/codereview.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
 mcp_server/plugins/code-review/CMakeFiles/codereview.dir/build: mcp_server/plugins/code-review/libcodereview.so
 .PHONY : mcp_server/plugins/code-review/CMakeFiles/codereview.dir/build
 
 mcp_server/plugins/code-review/CMakeFiles/codereview.dir/clean:
-	cd /home/ubuntu/ai/mcp/build/mcp_server/plugins/code-review && $(CMAKE_COMMAND) -P CMakeFiles/codereview.dir/cmake_clean.cmake
+	cd /home/shirley/share/mcp/build/mcp_server/plugins/code-review && $(CMAKE_COMMAND) -P CMakeFiles/codereview.dir/cmake_clean.cmake
 .PHONY : mcp_server/plugins/code-review/CMakeFiles/codereview.dir/clean
 
 mcp_server/plugins/code-review/CMakeFiles/codereview.dir/depend:
-	cd /home/ubuntu/ai/mcp/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/ubuntu/ai/mcp /home/ubuntu/ai/mcp/mcp_server/plugins/code-review /home/ubuntu/ai/mcp/build /home/ubuntu/ai/mcp/build/mcp_server/plugins/code-review /home/ubuntu/ai/mcp/build/mcp_server/plugins/code-review/CMakeFiles/codereview.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/shirley/share/mcp/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/shirley/share/mcp /home/shirley/share/mcp/mcp_server/plugins/code-review /home/shirley/share/mcp/build /home/shirley/share/mcp/build/mcp_server/plugins/code-review /home/shirley/share/mcp/build/mcp_server/plugins/code-review/CMakeFiles/codereview.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : mcp_server/plugins/code-review/CMakeFiles/codereview.dir/depend
 

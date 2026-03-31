@@ -1,7 +1,8 @@
 mcp_server/CMakeFiles/mcp_server.dir/src/main.cpp.o: \
- /home/ubuntu/ai/mcp/mcp_server/src/main.cpp /usr/include/stdc-predef.h \
- /home/ubuntu/ai/mcp/build/mcp_server/version.h \
- /home/ubuntu/ai/mcp/mcp_server/include/httplib.h \
+ /home/shirley/share/mcp/mcp_server/src/main.cpp \
+ /usr/include/stdc-predef.h \
+ /home/shirley/share/mcp/build/mcp_server/version.h \
+ /home/shirley/share/mcp/mcp_server/include/httplib.h \
  /usr/include/arpa/inet.h /usr/include/features.h \
  /usr/include/features-time64.h \
  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
@@ -355,23 +356,23 @@ mcp_server/CMakeFiles/mcp_server.dir/src/main.cpp.o: \
  /usr/include/c++/13/thread /usr/include/c++/13/unordered_set \
  /usr/include/c++/13/bits/unordered_set.h /usr/include/c++/13/utility \
  /usr/include/c++/13/bits/stl_relops.h \
- /home/ubuntu/ai/mcp/mcp_server/include/popl.hpp \
+ /home/shirley/share/mcp/mcp_server/include/popl.hpp \
  /usr/include/c++/13/fstream \
  /usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h \
  /usr/include/c++/13/bits/fstream.tcc \
- /home/ubuntu/ai/mcp/mcp_server/src/transport/StdioTransport.h \
- /home/ubuntu/ai/mcp/mcp_server/src/interface/ITransport.h \
+ /home/shirley/share/mcp/mcp_server/src/transport/StdioTransport.h \
+ /home/shirley/share/mcp/mcp_server/src/interface/ITransport.h \
  /usr/include/c++/13/future /usr/include/c++/13/bits/atomic_futex.h \
- /home/ubuntu/ai/mcp/mcp_server/src/transport/SseTransport.h \
+ /home/shirley/share/mcp/mcp_server/src/transport/SseTransport.h \
  /usr/include/c++/13/queue /usr/include/c++/13/bits/stl_queue.h \
- /home/ubuntu/ai/mcp/mcp_server/src/utils/SessionBuilder.h \
+ /home/shirley/share/mcp/mcp_server/src/utils/SessionBuilder.h \
  /usr/include/c++/13/chrono /usr/include/c++/13/bits/chrono_io.h \
  /usr/include/c++/13/format /usr/include/c++/13/charconv \
  /usr/include/c++/13/optional /usr/include/c++/13/span \
  /usr/include/c++/13/variant \
- /home/ubuntu/ai/mcp/mcp_server/src/server/Server.h \
- /home/ubuntu/ai/mcp/mcp_server/include/json.hpp \
+ /home/shirley/share/mcp/mcp_server/src/server/Server.h \
+ /home/shirley/share/mcp/mcp_server/include/json.hpp \
  /usr/include/c++/13/iterator /usr/include/c++/13/bits/stream_iterator.h \
  /usr/include/c++/13/forward_list /usr/include/c++/13/bits/forward_list.h \
  /usr/include/c++/13/bits/forward_list.tcc /usr/include/c++/13/valarray \
@@ -388,12 +389,12 @@ mcp_server/CMakeFiles/mcp_server.dir/src/main.cpp.o: \
  /usr/include/c++/13/bits/fs_path.h /usr/include/c++/13/codecvt \
  /usr/include/c++/13/bits/fs_dir.h /usr/include/c++/13/bits/fs_ops.h \
  /usr/include/c++/13/ranges /usr/include/c++/13/any \
- /home/ubuntu/ai/mcp/mcp_server/libs_tier_01/aixlog-1.5.0/include/aixlog.hpp \
+ /home/shirley/share/mcp/mcp_server/libs_tier_01/aixlog-1.5.0/include/aixlog.hpp \
  /usr/include/syslog.h /usr/include/x86_64-linux-gnu/sys/syslog.h \
  /usr/include/x86_64-linux-gnu/bits/syslog-path.h \
- /home/ubuntu/ai/mcp/mcp_server/src/loader/PluginsLoader.h \
+ /home/shirley/share/mcp/mcp_server/src/loader/PluginsLoader.h \
  /usr/include/dlfcn.h /usr/include/x86_64-linux-gnu/bits/dlfcn.h \
  /usr/include/x86_64-linux-gnu/bits/dl_find_object.h \
- /home/ubuntu/ai/mcp/mcp_server/src/interface/PluginAPI.h \
- /home/ubuntu/ai/mcp/mcp_server/src/utils/MCPBuilder.h \
- /home/ubuntu/ai/mcp/mcp_server/include/base64.hpp
+ /home/shirley/share/mcp/mcp_server/src/interface/PluginAPI.h \
+ /home/shirley/share/mcp/mcp_server/src/utils/MCPBuilder.h \
+ /home/shirley/share/mcp/mcp_server/include/base64.hpp

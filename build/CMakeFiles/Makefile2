@@ -54,10 +54,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/ubuntu/ai/mcp
+CMAKE_SOURCE_DIR = /home/shirley/share/mcp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/ubuntu/ai/mcp/build
+CMAKE_BINARY_DIR = /home/shirley/share/mcp/build
 
 #=============================================================================
 # Directory level rules for the build root directory
@@ -257,14 +257,14 @@ mcp_server/plugins/weather/clean: mcp_server/plugins/weather/CMakeFiles/weather.
 common/CMakeFiles/mcp_common.dir/all:
 	$(MAKE) $(MAKESILENT) -f common/CMakeFiles/mcp_common.dir/build.make common/CMakeFiles/mcp_common.dir/depend
 	$(MAKE) $(MAKESILENT) -f common/CMakeFiles/mcp_common.dir/build.make common/CMakeFiles/mcp_common.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=16,17 "Built target mcp_common"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=16,17 "Built target mcp_common"
 .PHONY : common/CMakeFiles/mcp_common.dir/all
 
 # Build rule for subdir invocation for target.
 common/CMakeFiles/mcp_common.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles 2
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 common/CMakeFiles/mcp_common.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles 0
 .PHONY : common/CMakeFiles/mcp_common.dir/rule
 
 # Convenience name for target.
@@ -283,14 +283,14 @@ common/CMakeFiles/mcp_common.dir/clean:
 mcp_client/CMakeFiles/mcp_client.dir/all: common/CMakeFiles/mcp_common.dir/all
 	$(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/depend
 	$(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=7,8,9,10,11,12,13,14,15 "Built target mcp_client"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=7,8,9,10,11,12,13,14,15 "Built target mcp_client"
 .PHONY : mcp_client/CMakeFiles/mcp_client.dir/all
 
 # Build rule for subdir invocation for target.
 mcp_client/CMakeFiles/mcp_client.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles 11
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles 11
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_client/CMakeFiles/mcp_client.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles 0
 .PHONY : mcp_client/CMakeFiles/mcp_client.dir/rule
 
 # Convenience name for target.
@@ -309,14 +309,14 @@ mcp_client/CMakeFiles/mcp_client.dir/clean:
 mcp_server/CMakeFiles/mcp_server.dir/all:
 	$(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/depend
 	$(MAKE) $(MAKESILENT) -f mcp_server/CMakeFiles/mcp_server.dir/build.make mcp_server/CMakeFiles/mcp_server.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=18,19,20,21,22,23,24 "Built target mcp_server"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=18,19,20,21,22,23,24 "Built target mcp_server"
 .PHONY : mcp_server/CMakeFiles/mcp_server.dir/all
 
 # Build rule for subdir invocation for target.
 mcp_server/CMakeFiles/mcp_server.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles 7
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles 7
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/CMakeFiles/mcp_server.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles 0
 .PHONY : mcp_server/CMakeFiles/mcp_server.dir/rule
 
 # Convenience name for target.
@@ -335,14 +335,14 @@ mcp_server/CMakeFiles/mcp_server.dir/clean:
 mcp_server/plugins/weather/CMakeFiles/weather.dir/all:
 	$(MAKE) $(MAKESILENT) -f mcp_server/plugins/weather/CMakeFiles/weather.dir/build.make mcp_server/plugins/weather/CMakeFiles/weather.dir/depend
 	$(MAKE) $(MAKESILENT) -f mcp_server/plugins/weather/CMakeFiles/weather.dir/build.make mcp_server/plugins/weather/CMakeFiles/weather.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=31,32 "Built target weather"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=31,32 "Built target weather"
 .PHONY : mcp_server/plugins/weather/CMakeFiles/weather.dir/all
 
 # Build rule for subdir invocation for target.
 mcp_server/plugins/weather/CMakeFiles/weather.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles 2
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/plugins/weather/CMakeFiles/weather.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles 0
 .PHONY : mcp_server/plugins/weather/CMakeFiles/weather.dir/rule
 
 # Convenience name for target.
@@ -361,14 +361,14 @@ mcp_server/plugins/weather/CMakeFiles/weather.dir/clean:
 mcp_server/plugins/sleep/CMakeFiles/sleep.dir/all:
 	$(MAKE) $(MAKESILENT) -f mcp_server/plugins/sleep/CMakeFiles/sleep.dir/build.make mcp_server/plugins/sleep/CMakeFiles/sleep.dir/depend
 	$(MAKE) $(MAKESILENT) -f mcp_server/plugins/sleep/CMakeFiles/sleep.dir/build.make mcp_server/plugins/sleep/CMakeFiles/sleep.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=29,30 "Built target sleep"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=29,30 "Built target sleep"
 .PHONY : mcp_server/plugins/sleep/CMakeFiles/sleep.dir/all
 
 # Build rule for subdir invocation for target.
 mcp_server/plugins/sleep/CMakeFiles/sleep.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles 2
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/plugins/sleep/CMakeFiles/sleep.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles 0
 .PHONY : mcp_server/plugins/sleep/CMakeFiles/sleep.dir/rule
 
 # Convenience name for target.
@@ -387,14 +387,14 @@ mcp_server/plugins/sleep/CMakeFiles/sleep.dir/clean:
 mcp_server/plugins/code-review/CMakeFiles/codereview.dir/all:
 	$(MAKE) $(MAKESILENT) -f mcp_server/plugins/code-review/CMakeFiles/codereview.dir/build.make mcp_server/plugins/code-review/CMakeFiles/codereview.dir/depend
 	$(MAKE) $(MAKESILENT) -f mcp_server/plugins/code-review/CMakeFiles/codereview.dir/build.make mcp_server/plugins/code-review/CMakeFiles/codereview.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=5,6 "Built target codereview"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=5,6 "Built target codereview"
 .PHONY : mcp_server/plugins/code-review/CMakeFiles/codereview.dir/all
 
 # Build rule for subdir invocation for target.
 mcp_server/plugins/code-review/CMakeFiles/codereview.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles 2
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/plugins/code-review/CMakeFiles/codereview.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles 0
 .PHONY : mcp_server/plugins/code-review/CMakeFiles/codereview.dir/rule
 
 # Convenience name for target.
@@ -413,14 +413,14 @@ mcp_server/plugins/code-review/CMakeFiles/codereview.dir/clean:
 mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/all:
 	$(MAKE) $(MAKESILENT) -f mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/build.make mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/depend
 	$(MAKE) $(MAKESILENT) -f mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/build.make mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=1,2 "Built target bacio-quote"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=1,2 "Built target bacio-quote"
 .PHONY : mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/all
 
 # Build rule for subdir invocation for target.
 mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles 2
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles 0
 .PHONY : mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/rule
 
 # Convenience name for target.
@@ -439,14 +439,14 @@ mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/clean:
 mcp_server/plugins/notification/CMakeFiles/notification.dir/all:
 	$(MAKE) $(MAKESILENT) -f mcp_server/plugins/notification/CMakeFiles/notification.dir/build.make mcp_server/plugins/notification/CMakeFiles/notification.dir/depend
 	$(MAKE) $(MAKESILENT) -f mcp_server/plugins/notification/CMakeFiles/notification.dir/build.make mcp_server/plugins/notification/CMakeFiles/notification.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=25,26 "Built target notification"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=25,26 "Built target notification"
 .PHONY : mcp_server/plugins/notification/CMakeFiles/notification.dir/all
 
 # Build rule for subdir invocation for target.
 mcp_server/plugins/notification/CMakeFiles/notification.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles 2
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/plugins/notification/CMakeFiles/notification.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles 0
 .PHONY : mcp_server/plugins/notification/CMakeFiles/notification.dir/rule
 
 # Convenience name for target.
@@ -465,14 +465,14 @@ mcp_server/plugins/notification/CMakeFiles/notification.dir/clean:
 mcp_server/plugins/calculator/CMakeFiles/calculator.dir/all:
 	$(MAKE) $(MAKESILENT) -f mcp_server/plugins/calculator/CMakeFiles/calculator.dir/build.make mcp_server/plugins/calculator/CMakeFiles/calculator.dir/depend
 	$(MAKE) $(MAKESILENT) -f mcp_server/plugins/calculator/CMakeFiles/calculator.dir/build.make mcp_server/plugins/calculator/CMakeFiles/calculator.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=3,4 "Built target calculator"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=3,4 "Built target calculator"
 .PHONY : mcp_server/plugins/calculator/CMakeFiles/calculator.dir/all
 
 # Build rule for subdir invocation for target.
 mcp_server/plugins/calculator/CMakeFiles/calculator.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles 2
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_server/plugins/calculator/CMakeFiles/calculator.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles 0
 .PHONY : mcp_server/plugins/calculator/CMakeFiles/calculator.dir/rule
 
 # Convenience name for target.
@@ -492,14 +492,14 @@ examples/CMakeFiles/rag_mcp_example.dir/all: common/CMakeFiles/mcp_common.dir/al
 examples/CMakeFiles/rag_mcp_example.dir/all: mcp_client/CMakeFiles/mcp_client.dir/all
 	$(MAKE) $(MAKESILENT) -f examples/CMakeFiles/rag_mcp_example.dir/build.make examples/CMakeFiles/rag_mcp_example.dir/depend
 	$(MAKE) $(MAKESILENT) -f examples/CMakeFiles/rag_mcp_example.dir/build.make examples/CMakeFiles/rag_mcp_example.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=27,28 "Built target rag_mcp_example"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=27,28 "Built target rag_mcp_example"
 .PHONY : examples/CMakeFiles/rag_mcp_example.dir/all
 
 # Build rule for subdir invocation for target.
 examples/CMakeFiles/rag_mcp_example.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles 13
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles 13
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 examples/CMakeFiles/rag_mcp_example.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles 0
 .PHONY : examples/CMakeFiles/rag_mcp_example.dir/rule
 
 # Convenience name for target.

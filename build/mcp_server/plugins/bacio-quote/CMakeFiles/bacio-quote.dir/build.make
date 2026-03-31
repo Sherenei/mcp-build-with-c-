@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/ubuntu/ai/mcp
+CMAKE_SOURCE_DIR = /home/shirley/share/mcp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/ubuntu/ai/mcp/build
+CMAKE_BINARY_DIR = /home/shirley/share/mcp/build
 
 # Include any dependencies generated for this target.
 include mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/depend.make
@@ -70,18 +70,18 @@ include mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/progress.make
 include mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/flags.make
 
 mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/BacioQuote.cpp.o: mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/flags.make
-mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/BacioQuote.cpp.o: /home/ubuntu/ai/mcp/mcp_server/plugins/bacio-quote/BacioQuote.cpp
+mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/BacioQuote.cpp.o: /home/shirley/share/mcp/mcp_server/plugins/bacio-quote/BacioQuote.cpp
 mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/BacioQuote.cpp.o: mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/BacioQuote.cpp.o"
-	cd /home/ubuntu/ai/mcp/build/mcp_server/plugins/bacio-quote && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/BacioQuote.cpp.o -MF CMakeFiles/bacio-quote.dir/BacioQuote.cpp.o.d -o CMakeFiles/bacio-quote.dir/BacioQuote.cpp.o -c /home/ubuntu/ai/mcp/mcp_server/plugins/bacio-quote/BacioQuote.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/BacioQuote.cpp.o"
+	cd /home/shirley/share/mcp/build/mcp_server/plugins/bacio-quote && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/BacioQuote.cpp.o -MF CMakeFiles/bacio-quote.dir/BacioQuote.cpp.o.d -o CMakeFiles/bacio-quote.dir/BacioQuote.cpp.o -c /home/shirley/share/mcp/mcp_server/plugins/bacio-quote/BacioQuote.cpp
 
 mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/BacioQuote.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/bacio-quote.dir/BacioQuote.cpp.i"
-	cd /home/ubuntu/ai/mcp/build/mcp_server/plugins/bacio-quote && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ubuntu/ai/mcp/mcp_server/plugins/bacio-quote/BacioQuote.cpp > CMakeFiles/bacio-quote.dir/BacioQuote.cpp.i
+	cd /home/shirley/share/mcp/build/mcp_server/plugins/bacio-quote && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/shirley/share/mcp/mcp_server/plugins/bacio-quote/BacioQuote.cpp > CMakeFiles/bacio-quote.dir/BacioQuote.cpp.i
 
 mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/BacioQuote.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/bacio-quote.dir/BacioQuote.cpp.s"
-	cd /home/ubuntu/ai/mcp/build/mcp_server/plugins/bacio-quote && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/ai/mcp/mcp_server/plugins/bacio-quote/BacioQuote.cpp -o CMakeFiles/bacio-quote.dir/BacioQuote.cpp.s
+	cd /home/shirley/share/mcp/build/mcp_server/plugins/bacio-quote && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/shirley/share/mcp/mcp_server/plugins/bacio-quote/BacioQuote.cpp -o CMakeFiles/bacio-quote.dir/BacioQuote.cpp.s
 
 # Object files for target bacio-quote
 bacio__quote_OBJECTS = \
@@ -93,18 +93,18 @@ bacio__quote_EXTERNAL_OBJECTS =
 mcp_server/plugins/bacio-quote/libbacio-quote.so: mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/BacioQuote.cpp.o
 mcp_server/plugins/bacio-quote/libbacio-quote.so: mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/build.make
 mcp_server/plugins/bacio-quote/libbacio-quote.so: mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX shared library libbacio-quote.so"
-	cd /home/ubuntu/ai/mcp/build/mcp_server/plugins/bacio-quote && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/bacio-quote.dir/link.txt --verbose=$(VERBOSE)
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX shared library libbacio-quote.so"
+	cd /home/shirley/share/mcp/build/mcp_server/plugins/bacio-quote && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/bacio-quote.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
 mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/build: mcp_server/plugins/bacio-quote/libbacio-quote.so
 .PHONY : mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/build
 
 mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/clean:
-	cd /home/ubuntu/ai/mcp/build/mcp_server/plugins/bacio-quote && $(CMAKE_COMMAND) -P CMakeFiles/bacio-quote.dir/cmake_clean.cmake
+	cd /home/shirley/share/mcp/build/mcp_server/plugins/bacio-quote && $(CMAKE_COMMAND) -P CMakeFiles/bacio-quote.dir/cmake_clean.cmake
 .PHONY : mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/clean
 
 mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/depend:
-	cd /home/ubuntu/ai/mcp/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/ubuntu/ai/mcp /home/ubuntu/ai/mcp/mcp_server/plugins/bacio-quote /home/ubuntu/ai/mcp/build /home/ubuntu/ai/mcp/build/mcp_server/plugins/bacio-quote /home/ubuntu/ai/mcp/build/mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/shirley/share/mcp/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/shirley/share/mcp /home/shirley/share/mcp/mcp_server/plugins/bacio-quote /home/shirley/share/mcp/build /home/shirley/share/mcp/build/mcp_server/plugins/bacio-quote /home/shirley/share/mcp/build/mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/depend
 

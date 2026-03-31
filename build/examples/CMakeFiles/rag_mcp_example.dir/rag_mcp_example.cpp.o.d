@@ -1,8 +1,8 @@
 examples/CMakeFiles/rag_mcp_example.dir/rag_mcp_example.cpp.o: \
- /home/ubuntu/ai/mcp/examples/rag_mcp_example.cpp \
+ /home/shirley/share/mcp/examples/rag_mcp_example.cpp \
  /usr/include/stdc-predef.h \
- /home/ubuntu/ai/mcp/mcp_client/include/agent_rpc/mcp/mcp_agent_integration.h \
- /home/ubuntu/ai/mcp/mcp_client/include/agent_rpc/mcp/mcp_client.h \
+ /home/shirley/share/mcp/mcp_client/include/agent_rpc/mcp/mcp_agent_integration.h \
+ /home/shirley/share/mcp/mcp_client/include/agent_rpc/mcp/mcp_client.h \
  /usr/include/c++/13/string /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
@@ -233,7 +233,7 @@ examples/CMakeFiles/rag_mcp_example.dir/rag_mcp_example.cpp.o: \
  /usr/include/c++/13/condition_variable /usr/include/c++/13/queue \
  /usr/include/c++/13/deque /usr/include/c++/13/bits/stl_deque.h \
  /usr/include/c++/13/bits/deque.tcc /usr/include/c++/13/bits/stl_queue.h \
- /home/ubuntu/ai/mcp/common/include/agent_rpc/common/types.h \
+ /home/shirley/share/mcp/common/include/agent_rpc/common/types.h \
  /usr/include/c++/13/chrono /usr/include/c++/13/sstream \
  /usr/include/c++/13/istream /usr/include/c++/13/bits/istream.tcc \
  /usr/include/c++/13/bits/sstream.tcc \
@@ -248,7 +248,7 @@ examples/CMakeFiles/rag_mcp_example.dir/rag_mcp_example.cpp.o: \
  /usr/include/c++/13/bits/quoted_string.h /usr/include/c++/13/format \
  /usr/include/c++/13/charconv /usr/include/c++/13/optional \
  /usr/include/c++/13/span /usr/include/c++/13/variant \
- /home/ubuntu/ai/mcp/common/include/agent_rpc/common/logger.h \
+ /home/shirley/share/mcp/common/include/agent_rpc/common/logger.h \
  /usr/include/c++/13/fstream \
  /usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h \

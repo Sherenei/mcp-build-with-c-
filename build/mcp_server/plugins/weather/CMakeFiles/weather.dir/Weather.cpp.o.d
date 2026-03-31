@@ -1,8 +1,8 @@
 mcp_server/plugins/weather/CMakeFiles/weather.dir/Weather.cpp.o: \
- /home/ubuntu/ai/mcp/mcp_server/plugins/weather/Weather.cpp \
+ /home/shirley/share/mcp/mcp_server/plugins/weather/Weather.cpp \
  /usr/include/stdc-predef.h \
- /home/ubuntu/ai/mcp/mcp_server/src/interface/PluginAPI.h \
- /home/ubuntu/ai/mcp/mcp_server/include/json.hpp \
+ /home/shirley/share/mcp/mcp_server/src/interface/PluginAPI.h \
+ /home/shirley/share/mcp/mcp_server/include/json.hpp \
  /usr/include/c++/13/algorithm /usr/include/c++/13/bits/stl_algobase.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
@@ -273,7 +273,7 @@ mcp_server/plugins/weather/CMakeFiles/weather.dir/Weather.cpp.o: \
  /usr/include/c++/13/span /usr/include/c++/13/numeric \
  /usr/include/c++/13/bits/stl_numeric.h \
  /usr/include/c++/13/pstl/glue_numeric_defs.h /usr/include/c++/13/any \
- /home/ubuntu/ai/mcp/mcp_server/include/httplib.h \
+ /home/shirley/share/mcp/mcp_server/include/httplib.h \
  /usr/include/arpa/inet.h /usr/include/netinet/in.h \
  /usr/include/x86_64-linux-gnu/sys/socket.h \
  /usr/include/x86_64-linux-gnu/bits/types/struct_iovec.h \

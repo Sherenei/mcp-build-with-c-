@@ -1,5 +1,5 @@
 mcp_server/plugins/calculator/CMakeFiles/calculator.dir/Calculator.cpp.o: \
- /home/ubuntu/ai/mcp/mcp_server/plugins/calculator/Calculator.cpp \
+ /home/shirley/share/mcp/mcp_server/plugins/calculator/Calculator.cpp \
  /usr/include/stdc-predef.h /usr/include/c++/13/cmath \
  /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
@@ -183,8 +183,8 @@ mcp_server/plugins/calculator/CMakeFiles/calculator.dir/Calculator.cpp.o: \
  /usr/include/c++/13/deque /usr/include/c++/13/bits/stl_uninitialized.h \
  /usr/include/c++/13/bits/stl_deque.h /usr/include/c++/13/bits/deque.tcc \
  /usr/include/c++/13/bits/stl_stack.h \
- /home/ubuntu/ai/mcp/mcp_server/src/interface/PluginAPI.h \
- /home/ubuntu/ai/mcp/mcp_server/include/json.hpp \
+ /home/shirley/share/mcp/mcp_server/src/interface/PluginAPI.h \
+ /home/shirley/share/mcp/mcp_server/include/json.hpp \
  /usr/include/c++/13/algorithm /usr/include/c++/13/bits/stl_algo.h \
  /usr/include/c++/13/bits/algorithmfwd.h \
  /usr/include/c++/13/bits/stl_heap.h \

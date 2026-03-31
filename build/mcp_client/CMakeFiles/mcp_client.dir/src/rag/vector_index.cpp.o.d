@@ -1,7 +1,7 @@
 mcp_client/CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.o: \
- /home/ubuntu/ai/mcp/mcp_client/src/rag/vector_index.cpp \
+ /home/shirley/share/mcp/mcp_client/src/rag/vector_index.cpp \
  /usr/include/stdc-predef.h \
- /home/ubuntu/ai/mcp/mcp_client/include/agent_rpc/mcp/rag/vector_index.h \
+ /home/shirley/share/mcp/mcp_client/include/agent_rpc/mcp/rag/vector_index.h \
  /usr/include/c++/13/string /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
@@ -162,8 +162,8 @@ mcp_client/CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.o: \
  /usr/include/c++/13/ext/atomicity.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
  /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
- /home/ubuntu/ai/mcp/common/include/agent_rpc/common/logger.h \
- /home/ubuntu/ai/mcp/common/include/agent_rpc/common/types.h \
+ /home/shirley/share/mcp/common/include/agent_rpc/common/logger.h \
+ /home/shirley/share/mcp/common/include/agent_rpc/common/types.h \
  /usr/include/c++/13/map /usr/include/c++/13/bits/stl_tree.h \
  /usr/include/c++/13/bits/stl_map.h \
  /usr/include/c++/13/bits/stl_multimap.h /usr/include/c++/13/memory \

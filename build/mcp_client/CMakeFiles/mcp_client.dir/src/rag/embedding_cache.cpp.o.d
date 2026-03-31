@@ -1,7 +1,7 @@
 mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.o: \
- /home/ubuntu/ai/mcp/mcp_client/src/rag/embedding_cache.cpp \
+ /home/shirley/share/mcp/mcp_client/src/rag/embedding_cache.cpp \
  /usr/include/stdc-predef.h \
- /home/ubuntu/ai/mcp/mcp_client/include/agent_rpc/mcp/rag/embedding_cache.h \
+ /home/shirley/share/mcp/mcp_client/include/agent_rpc/mcp/rag/embedding_cache.h \
  /usr/include/c++/13/string /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \

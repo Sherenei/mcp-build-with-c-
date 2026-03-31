@@ -1,5 +1,5 @@
 mcp_server/CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.o: \
- /home/ubuntu/ai/mcp/mcp_server/src/transport/StdioTransport.cpp \
+ /home/shirley/share/mcp/mcp_server/src/transport/StdioTransport.cpp \
  /usr/include/stdc-predef.h /usr/include/c++/13/iostream \
  /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
@@ -155,8 +155,8 @@ mcp_server/CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.o: \
  /usr/include/c++/13/bits/basic_ios.tcc \
  /usr/include/c++/13/bits/ostream.tcc /usr/include/c++/13/istream \
  /usr/include/c++/13/bits/istream.tcc \
- /home/ubuntu/ai/mcp/mcp_server/src/transport/StdioTransport.h \
- /home/ubuntu/ai/mcp/mcp_server/src/interface/ITransport.h \
+ /home/shirley/share/mcp/mcp_server/src/transport/StdioTransport.h \
+ /home/shirley/share/mcp/mcp_server/src/interface/ITransport.h \
  /usr/include/c++/13/future /usr/include/c++/13/mutex \
  /usr/include/c++/13/bits/chrono.h /usr/include/c++/13/ratio \
  /usr/include/c++/13/cstdint \
@@ -206,7 +206,7 @@ mcp_server/CMakeFiles/mcp_server.dir/src/transport/StdioTransport.cpp.o: \
  /usr/include/x86_64-linux-gnu/bits/semaphore.h \
  /usr/include/c++/13/bits/atomic_futex.h \
  /usr/include/c++/13/bits/std_function.h \
- /home/ubuntu/ai/mcp/mcp_server/libs_tier_01/aixlog-1.5.0/include/aixlog.hpp \
+ /home/shirley/share/mcp/mcp_server/libs_tier_01/aixlog-1.5.0/include/aixlog.hpp \
  /usr/include/c++/13/algorithm /usr/include/c++/13/bits/stl_algo.h \
  /usr/include/c++/13/bits/algorithmfwd.h \
  /usr/include/c++/13/bits/stl_heap.h \

@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = -DWEATHER_EXPORTS -Dweather_EXPORTS
 
-CXX_INCLUDES = -I/home/ubuntu/ai/mcp/mcp_server/include -I/home/ubuntu/ai/mcp/mcp_server/src/interface
+CXX_INCLUDES = -I/home/shirley/share/mcp/mcp_server/include -I/home/shirley/share/mcp/mcp_server/src/interface
 
 CXX_FLAGS = -std=gnu++20 -fPIC
 

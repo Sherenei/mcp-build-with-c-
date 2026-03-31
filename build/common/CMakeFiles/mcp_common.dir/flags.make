@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/home/ubuntu/ai/mcp/common/include
+CXX_INCLUDES = -I/home/shirley/share/mcp/common/include
 
 CXX_FLAGS = -std=gnu++20 -Wall -Wextra
 

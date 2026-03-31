@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/ubuntu/ai/mcp
+CMAKE_SOURCE_DIR = /home/shirley/share/mcp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/ubuntu/ai/mcp/build
+CMAKE_BINARY_DIR = /home/shirley/share/mcp/build
 
 # Include any dependencies generated for this target.
 include mcp_server/plugins/notification/CMakeFiles/notification.dir/depend.make
@@ -70,18 +70,18 @@ include mcp_server/plugins/notification/CMakeFiles/notification.dir/progress.mak
 include mcp_server/plugins/notification/CMakeFiles/notification.dir/flags.make
 
 mcp_server/plugins/notification/CMakeFiles/notification.dir/Notification.cpp.o: mcp_server/plugins/notification/CMakeFiles/notification.dir/flags.make
-mcp_server/plugins/notification/CMakeFiles/notification.dir/Notification.cpp.o: /home/ubuntu/ai/mcp/mcp_server/plugins/notification/Notification.cpp
+mcp_server/plugins/notification/CMakeFiles/notification.dir/Notification.cpp.o: /home/shirley/share/mcp/mcp_server/plugins/notification/Notification.cpp
 mcp_server/plugins/notification/CMakeFiles/notification.dir/Notification.cpp.o: mcp_server/plugins/notification/CMakeFiles/notification.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object mcp_server/plugins/notification/CMakeFiles/notification.dir/Notification.cpp.o"
-	cd /home/ubuntu/ai/mcp/build/mcp_server/plugins/notification && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_server/plugins/notification/CMakeFiles/notification.dir/Notification.cpp.o -MF CMakeFiles/notification.dir/Notification.cpp.o.d -o CMakeFiles/notification.dir/Notification.cpp.o -c /home/ubuntu/ai/mcp/mcp_server/plugins/notification/Notification.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object mcp_server/plugins/notification/CMakeFiles/notification.dir/Notification.cpp.o"
+	cd /home/shirley/share/mcp/build/mcp_server/plugins/notification && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT mcp_server/plugins/notification/CMakeFiles/notification.dir/Notification.cpp.o -MF CMakeFiles/notification.dir/Notification.cpp.o.d -o CMakeFiles/notification.dir/Notification.cpp.o -c /home/shirley/share/mcp/mcp_server/plugins/notification/Notification.cpp
 
 mcp_server/plugins/notification/CMakeFiles/notification.dir/Notification.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/notification.dir/Notification.cpp.i"
-	cd /home/ubuntu/ai/mcp/build/mcp_server/plugins/notification && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ubuntu/ai/mcp/mcp_server/plugins/notification/Notification.cpp > CMakeFiles/notification.dir/Notification.cpp.i
+	cd /home/shirley/share/mcp/build/mcp_server/plugins/notification && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/shirley/share/mcp/mcp_server/plugins/notification/Notification.cpp > CMakeFiles/notification.dir/Notification.cpp.i
 
 mcp_server/plugins/notification/CMakeFiles/notification.dir/Notification.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/notification.dir/Notification.cpp.s"
-	cd /home/ubuntu/ai/mcp/build/mcp_server/plugins/notification && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ubuntu/ai/mcp/mcp_server/plugins/notification/Notification.cpp -o CMakeFiles/notification.dir/Notification.cpp.s
+	cd /home/shirley/share/mcp/build/mcp_server/plugins/notification && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/shirley/share/mcp/mcp_server/plugins/notification/Notification.cpp -o CMakeFiles/notification.dir/Notification.cpp.s
 
 # Object files for target notification
 notification_OBJECTS = \
@@ -93,18 +93,18 @@ notification_EXTERNAL_OBJECTS =
 mcp_server/plugins/notification/libnotification.so: mcp_server/plugins/notification/CMakeFiles/notification.dir/Notification.cpp.o
 mcp_server/plugins/notification/libnotification.so: mcp_server/plugins/notification/CMakeFiles/notification.dir/build.make
 mcp_server/plugins/notification/libnotification.so: mcp_server/plugins/notification/CMakeFiles/notification.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ubuntu/ai/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX shared library libnotification.so"
-	cd /home/ubuntu/ai/mcp/build/mcp_server/plugins/notification && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/notification.dir/link.txt --verbose=$(VERBOSE)
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/shirley/share/mcp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX shared library libnotification.so"
+	cd /home/shirley/share/mcp/build/mcp_server/plugins/notification && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/notification.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
 mcp_server/plugins/notification/CMakeFiles/notification.dir/build: mcp_server/plugins/notification/libnotification.so
 .PHONY : mcp_server/plugins/notification/CMakeFiles/notification.dir/build
 
 mcp_server/plugins/notification/CMakeFiles/notification.dir/clean:
-	cd /home/ubuntu/ai/mcp/build/mcp_server/plugins/notification && $(CMAKE_COMMAND) -P CMakeFiles/notification.dir/cmake_clean.cmake
+	cd /home/shirley/share/mcp/build/mcp_server/plugins/notification && $(CMAKE_COMMAND) -P CMakeFiles/notification.dir/cmake_clean.cmake
 .PHONY : mcp_server/plugins/notification/CMakeFiles/notification.dir/clean
 
 mcp_server/plugins/notification/CMakeFiles/notification.dir/depend:
-	cd /home/ubuntu/ai/mcp/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/ubuntu/ai/mcp /home/ubuntu/ai/mcp/mcp_server/plugins/notification /home/ubuntu/ai/mcp/build /home/ubuntu/ai/mcp/build/mcp_server/plugins/notification /home/ubuntu/ai/mcp/build/mcp_server/plugins/notification/CMakeFiles/notification.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/shirley/share/mcp/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/shirley/share/mcp /home/shirley/share/mcp/mcp_server/plugins/notification /home/shirley/share/mcp/build /home/shirley/share/mcp/build/mcp_server/plugins/notification /home/shirley/share/mcp/build/mcp_server/plugins/notification/CMakeFiles/notification.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : mcp_server/plugins/notification/CMakeFiles/notification.dir/depend
 

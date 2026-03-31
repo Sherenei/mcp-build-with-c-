@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/ubuntu/ai/mcp/mcp_server/plugins/sleep/Sleep.cpp" "mcp_server/plugins/sleep/CMakeFiles/sleep.dir/Sleep.cpp.o" "gcc" "mcp_server/plugins/sleep/CMakeFiles/sleep.dir/Sleep.cpp.o.d"
+  "/home/shirley/share/mcp/mcp_server/plugins/sleep/Sleep.cpp" "mcp_server/plugins/sleep/CMakeFiles/sleep.dir/Sleep.cpp.o" "gcc" "mcp_server/plugins/sleep/CMakeFiles/sleep.dir/Sleep.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

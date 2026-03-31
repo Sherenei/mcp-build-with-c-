@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/ubuntu/ai/mcp
+CMAKE_SOURCE_DIR = /home/shirley/share/mcp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/ubuntu/ai/mcp/build
+CMAKE_BINARY_DIR = /home/shirley/share/mcp/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -132,14 +132,14 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	cd /home/ubuntu/ai/mcp/build && $(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles /home/ubuntu/ai/mcp/build/common//CMakeFiles/progress.marks
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 common/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles 0
+	cd /home/shirley/share/mcp/build && $(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles /home/shirley/share/mcp/build/common//CMakeFiles/progress.marks
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 common/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 common/clean
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 common/clean
 .PHONY : clean
 
 # The main clean target
@@ -148,22 +148,22 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 common/preinstall
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 common/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 common/preinstall
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 common/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /home/ubuntu/ai/mcp/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /home/shirley/share/mcp/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 common/CMakeFiles/mcp_common.dir/rule:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 common/CMakeFiles/mcp_common.dir/rule
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 common/CMakeFiles/mcp_common.dir/rule
 .PHONY : common/CMakeFiles/mcp_common.dir/rule
 
 # Convenience name for target.
@@ -172,7 +172,7 @@ mcp_common: common/CMakeFiles/mcp_common.dir/rule
 
 # fast build rule for target.
 mcp_common/fast:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f common/CMakeFiles/mcp_common.dir/build.make common/CMakeFiles/mcp_common.dir/build
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f common/CMakeFiles/mcp_common.dir/build.make common/CMakeFiles/mcp_common.dir/build
 .PHONY : mcp_common/fast
 
 src/logger.o: src/logger.cpp.o
@@ -180,7 +180,7 @@ src/logger.o: src/logger.cpp.o
 
 # target to build an object file
 src/logger.cpp.o:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f common/CMakeFiles/mcp_common.dir/build.make common/CMakeFiles/mcp_common.dir/src/logger.cpp.o
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f common/CMakeFiles/mcp_common.dir/build.make common/CMakeFiles/mcp_common.dir/src/logger.cpp.o
 .PHONY : src/logger.cpp.o
 
 src/logger.i: src/logger.cpp.i
@@ -188,7 +188,7 @@ src/logger.i: src/logger.cpp.i
 
 # target to preprocess a source file
 src/logger.cpp.i:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f common/CMakeFiles/mcp_common.dir/build.make common/CMakeFiles/mcp_common.dir/src/logger.cpp.i
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f common/CMakeFiles/mcp_common.dir/build.make common/CMakeFiles/mcp_common.dir/src/logger.cpp.i
 .PHONY : src/logger.cpp.i
 
 src/logger.s: src/logger.cpp.s
@@ -196,7 +196,7 @@ src/logger.s: src/logger.cpp.s
 
 # target to generate assembly for a file
 src/logger.cpp.s:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f common/CMakeFiles/mcp_common.dir/build.make common/CMakeFiles/mcp_common.dir/src/logger.cpp.s
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f common/CMakeFiles/mcp_common.dir/build.make common/CMakeFiles/mcp_common.dir/src/logger.cpp.s
 .PHONY : src/logger.cpp.s
 
 # Help Target
@@ -226,6 +226,6 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /home/ubuntu/ai/mcp/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /home/shirley/share/mcp/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

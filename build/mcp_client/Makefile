@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/ubuntu/ai/mcp
+CMAKE_SOURCE_DIR = /home/shirley/share/mcp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/ubuntu/ai/mcp/build
+CMAKE_BINARY_DIR = /home/shirley/share/mcp/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -132,14 +132,14 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	cd /home/ubuntu/ai/mcp/build && $(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles /home/ubuntu/ai/mcp/build/mcp_client//CMakeFiles/progress.marks
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_client/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ubuntu/ai/mcp/build/CMakeFiles 0
+	cd /home/shirley/share/mcp/build && $(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles /home/shirley/share/mcp/build/mcp_client//CMakeFiles/progress.marks
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_client/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/shirley/share/mcp/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_client/clean
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_client/clean
 .PHONY : clean
 
 # The main clean target
@@ -148,22 +148,22 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_client/preinstall
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_client/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_client/preinstall
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_client/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /home/ubuntu/ai/mcp/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /home/shirley/share/mcp/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 mcp_client/CMakeFiles/mcp_client.dir/rule:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_client/CMakeFiles/mcp_client.dir/rule
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mcp_client/CMakeFiles/mcp_client.dir/rule
 .PHONY : mcp_client/CMakeFiles/mcp_client.dir/rule
 
 # Convenience name for target.
@@ -172,7 +172,7 @@ mcp_client: mcp_client/CMakeFiles/mcp_client.dir/rule
 
 # fast build rule for target.
 mcp_client/fast:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/build
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/build
 .PHONY : mcp_client/fast
 
 src/mcp_agent_integration.o: src/mcp_agent_integration.cpp.o
@@ -180,7 +180,7 @@ src/mcp_agent_integration.o: src/mcp_agent_integration.cpp.o
 
 # target to build an object file
 src/mcp_agent_integration.cpp.o:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.o
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.o
 .PHONY : src/mcp_agent_integration.cpp.o
 
 src/mcp_agent_integration.i: src/mcp_agent_integration.cpp.i
@@ -188,7 +188,7 @@ src/mcp_agent_integration.i: src/mcp_agent_integration.cpp.i
 
 # target to preprocess a source file
 src/mcp_agent_integration.cpp.i:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.i
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.i
 .PHONY : src/mcp_agent_integration.cpp.i
 
 src/mcp_agent_integration.s: src/mcp_agent_integration.cpp.s
@@ -196,7 +196,7 @@ src/mcp_agent_integration.s: src/mcp_agent_integration.cpp.s
 
 # target to generate assembly for a file
 src/mcp_agent_integration.cpp.s:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.s
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.s
 .PHONY : src/mcp_agent_integration.cpp.s
 
 src/mcp_client.o: src/mcp_client.cpp.o
@@ -204,7 +204,7 @@ src/mcp_client.o: src/mcp_client.cpp.o
 
 # target to build an object file
 src/mcp_client.cpp.o:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/mcp_client.cpp.o
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/mcp_client.cpp.o
 .PHONY : src/mcp_client.cpp.o
 
 src/mcp_client.i: src/mcp_client.cpp.i
@@ -212,7 +212,7 @@ src/mcp_client.i: src/mcp_client.cpp.i
 
 # target to preprocess a source file
 src/mcp_client.cpp.i:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/mcp_client.cpp.i
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/mcp_client.cpp.i
 .PHONY : src/mcp_client.cpp.i
 
 src/mcp_client.s: src/mcp_client.cpp.s
@@ -220,7 +220,7 @@ src/mcp_client.s: src/mcp_client.cpp.s
 
 # target to generate assembly for a file
 src/mcp_client.cpp.s:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/mcp_client.cpp.s
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/mcp_client.cpp.s
 .PHONY : src/mcp_client.cpp.s
 
 src/mcp_tool_manager.o: src/mcp_tool_manager.cpp.o
@@ -228,7 +228,7 @@ src/mcp_tool_manager.o: src/mcp_tool_manager.cpp.o
 
 # target to build an object file
 src/mcp_tool_manager.cpp.o:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/mcp_tool_manager.cpp.o
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/mcp_tool_manager.cpp.o
 .PHONY : src/mcp_tool_manager.cpp.o
 
 src/mcp_tool_manager.i: src/mcp_tool_manager.cpp.i
@@ -236,7 +236,7 @@ src/mcp_tool_manager.i: src/mcp_tool_manager.cpp.i
 
 # target to preprocess a source file
 src/mcp_tool_manager.cpp.i:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/mcp_tool_manager.cpp.i
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/mcp_tool_manager.cpp.i
 .PHONY : src/mcp_tool_manager.cpp.i
 
 src/mcp_tool_manager.s: src/mcp_tool_manager.cpp.s
@@ -244,7 +244,7 @@ src/mcp_tool_manager.s: src/mcp_tool_manager.cpp.s
 
 # target to generate assembly for a file
 src/mcp_tool_manager.cpp.s:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/mcp_tool_manager.cpp.s
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/mcp_tool_manager.cpp.s
 .PHONY : src/mcp_tool_manager.cpp.s
 
 src/rag/embedding_cache.o: src/rag/embedding_cache.cpp.o
@@ -252,7 +252,7 @@ src/rag/embedding_cache.o: src/rag/embedding_cache.cpp.o
 
 # target to build an object file
 src/rag/embedding_cache.cpp.o:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.o
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.o
 .PHONY : src/rag/embedding_cache.cpp.o
 
 src/rag/embedding_cache.i: src/rag/embedding_cache.cpp.i
@@ -260,7 +260,7 @@ src/rag/embedding_cache.i: src/rag/embedding_cache.cpp.i
 
 # target to preprocess a source file
 src/rag/embedding_cache.cpp.i:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.i
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.i
 .PHONY : src/rag/embedding_cache.cpp.i
 
 src/rag/embedding_cache.s: src/rag/embedding_cache.cpp.s
@@ -268,7 +268,7 @@ src/rag/embedding_cache.s: src/rag/embedding_cache.cpp.s
 
 # target to generate assembly for a file
 src/rag/embedding_cache.cpp.s:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.s
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_cache.cpp.s
 .PHONY : src/rag/embedding_cache.cpp.s
 
 src/rag/embedding_service.o: src/rag/embedding_service.cpp.o
@@ -276,7 +276,7 @@ src/rag/embedding_service.o: src/rag/embedding_service.cpp.o
 
 # target to build an object file
 src/rag/embedding_service.cpp.o:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_service.cpp.o
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_service.cpp.o
 .PHONY : src/rag/embedding_service.cpp.o
 
 src/rag/embedding_service.i: src/rag/embedding_service.cpp.i
@@ -284,7 +284,7 @@ src/rag/embedding_service.i: src/rag/embedding_service.cpp.i
 
 # target to preprocess a source file
 src/rag/embedding_service.cpp.i:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_service.cpp.i
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_service.cpp.i
 .PHONY : src/rag/embedding_service.cpp.i
 
 src/rag/embedding_service.s: src/rag/embedding_service.cpp.s
@@ -292,7 +292,7 @@ src/rag/embedding_service.s: src/rag/embedding_service.cpp.s
 
 # target to generate assembly for a file
 src/rag/embedding_service.cpp.s:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_service.cpp.s
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/embedding_service.cpp.s
 .PHONY : src/rag/embedding_service.cpp.s
 
 src/rag/tool_retriever.o: src/rag/tool_retriever.cpp.o
@@ -300,7 +300,7 @@ src/rag/tool_retriever.o: src/rag/tool_retriever.cpp.o
 
 # target to build an object file
 src/rag/tool_retriever.cpp.o:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_retriever.cpp.o
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_retriever.cpp.o
 .PHONY : src/rag/tool_retriever.cpp.o
 
 src/rag/tool_retriever.i: src/rag/tool_retriever.cpp.i
@@ -308,7 +308,7 @@ src/rag/tool_retriever.i: src/rag/tool_retriever.cpp.i
 
 # target to preprocess a source file
 src/rag/tool_retriever.cpp.i:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_retriever.cpp.i
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_retriever.cpp.i
 .PHONY : src/rag/tool_retriever.cpp.i
 
 src/rag/tool_retriever.s: src/rag/tool_retriever.cpp.s
@@ -316,7 +316,7 @@ src/rag/tool_retriever.s: src/rag/tool_retriever.cpp.s
 
 # target to generate assembly for a file
 src/rag/tool_retriever.cpp.s:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_retriever.cpp.s
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_retriever.cpp.s
 .PHONY : src/rag/tool_retriever.cpp.s
 
 src/rag/tool_validator.o: src/rag/tool_validator.cpp.o
@@ -324,7 +324,7 @@ src/rag/tool_validator.o: src/rag/tool_validator.cpp.o
 
 # target to build an object file
 src/rag/tool_validator.cpp.o:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.o
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.o
 .PHONY : src/rag/tool_validator.cpp.o
 
 src/rag/tool_validator.i: src/rag/tool_validator.cpp.i
@@ -332,7 +332,7 @@ src/rag/tool_validator.i: src/rag/tool_validator.cpp.i
 
 # target to preprocess a source file
 src/rag/tool_validator.cpp.i:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.i
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.i
 .PHONY : src/rag/tool_validator.cpp.i
 
 src/rag/tool_validator.s: src/rag/tool_validator.cpp.s
@@ -340,7 +340,7 @@ src/rag/tool_validator.s: src/rag/tool_validator.cpp.s
 
 # target to generate assembly for a file
 src/rag/tool_validator.cpp.s:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.s
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/tool_validator.cpp.s
 .PHONY : src/rag/tool_validator.cpp.s
 
 src/rag/vector_index.o: src/rag/vector_index.cpp.o
@@ -348,7 +348,7 @@ src/rag/vector_index.o: src/rag/vector_index.cpp.o
 
 # target to build an object file
 src/rag/vector_index.cpp.o:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.o
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.o
 .PHONY : src/rag/vector_index.cpp.o
 
 src/rag/vector_index.i: src/rag/vector_index.cpp.i
@@ -356,7 +356,7 @@ src/rag/vector_index.i: src/rag/vector_index.cpp.i
 
 # target to preprocess a source file
 src/rag/vector_index.cpp.i:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.i
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.i
 .PHONY : src/rag/vector_index.cpp.i
 
 src/rag/vector_index.s: src/rag/vector_index.cpp.s
@@ -364,7 +364,7 @@ src/rag/vector_index.s: src/rag/vector_index.cpp.s
 
 # target to generate assembly for a file
 src/rag/vector_index.cpp.s:
-	cd /home/ubuntu/ai/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.s
+	cd /home/shirley/share/mcp/build && $(MAKE) $(MAKESILENT) -f mcp_client/CMakeFiles/mcp_client.dir/build.make mcp_client/CMakeFiles/mcp_client.dir/src/rag/vector_index.cpp.s
 .PHONY : src/rag/vector_index.cpp.s
 
 # Help Target
@@ -415,6 +415,6 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /home/ubuntu/ai/mcp/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /home/shirley/share/mcp/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

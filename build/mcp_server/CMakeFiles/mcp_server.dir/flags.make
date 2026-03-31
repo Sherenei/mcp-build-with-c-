@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/home/ubuntu/ai/mcp/mcp_server/include -I/home/ubuntu/ai/mcp/mcp_server/src -I/home/ubuntu/ai/mcp/mcp_server/src/transport -I/home/ubuntu/ai/mcp/mcp_server/src/interface -I/home/ubuntu/ai/mcp/mcp_server/libs_tier_01/aixlog-1.5.0/include -I/home/ubuntu/ai/mcp/build/mcp_server
+CXX_INCLUDES = -I/home/shirley/share/mcp/mcp_server/include -I/home/shirley/share/mcp/mcp_server/src -I/home/shirley/share/mcp/mcp_server/src/transport -I/home/shirley/share/mcp/mcp_server/src/interface -I/home/shirley/share/mcp/mcp_server/libs_tier_01/aixlog-1.5.0/include -I/home/shirley/share/mcp/build/mcp_server
 
 CXX_FLAGS = -std=gnu++20
 

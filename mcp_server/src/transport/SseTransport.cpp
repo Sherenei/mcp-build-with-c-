@@ -198,7 +198,7 @@ namespace vx::transport {
                     client_connected_.store(false);
                     outgoing_cv_.notify_all();
                     incoming_cv_.notify_all();
-                    return false; // stop content provider
+                    return false; // stop content provider  //继续就返回true,此时content provider会继续被调用，直到返回false或者连接断开
                 };
 
                 try {

@@ -1,8 +1,8 @@
 mcp_client/CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.o: \
- /home/ubuntu/ai/mcp/mcp_client/src/mcp_agent_integration.cpp \
+ /home/shirley/share/mcp/mcp_client/src/mcp_agent_integration.cpp \
  /usr/include/stdc-predef.h \
- /home/ubuntu/ai/mcp/mcp_client/include/agent_rpc/mcp/mcp_agent_integration.h \
- /home/ubuntu/ai/mcp/mcp_client/include/agent_rpc/mcp/mcp_client.h \
+ /home/shirley/share/mcp/mcp_client/include/agent_rpc/mcp/mcp_agent_integration.h \
+ /home/shirley/share/mcp/mcp_client/include/agent_rpc/mcp/mcp_client.h \
  /usr/include/c++/13/string /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
@@ -233,7 +233,7 @@ mcp_client/CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.o: \
  /usr/include/c++/13/condition_variable /usr/include/c++/13/queue \
  /usr/include/c++/13/deque /usr/include/c++/13/bits/stl_deque.h \
  /usr/include/c++/13/bits/deque.tcc /usr/include/c++/13/bits/stl_queue.h \
- /home/ubuntu/ai/mcp/common/include/agent_rpc/common/types.h \
+ /home/shirley/share/mcp/common/include/agent_rpc/common/types.h \
  /usr/include/c++/13/chrono /usr/include/c++/13/sstream \
  /usr/include/c++/13/istream /usr/include/c++/13/bits/istream.tcc \
  /usr/include/c++/13/bits/sstream.tcc \
@@ -248,17 +248,17 @@ mcp_client/CMakeFiles/mcp_client.dir/src/mcp_agent_integration.cpp.o: \
  /usr/include/c++/13/bits/quoted_string.h /usr/include/c++/13/format \
  /usr/include/c++/13/charconv /usr/include/c++/13/optional \
  /usr/include/c++/13/span /usr/include/c++/13/variant \
- /home/ubuntu/ai/mcp/common/include/agent_rpc/common/logger.h \
+ /home/shirley/share/mcp/common/include/agent_rpc/common/logger.h \
  /usr/include/c++/13/fstream \
  /usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h \
  /usr/include/c++/13/bits/fstream.tcc \
- /home/ubuntu/ai/mcp/mcp_client/include/agent_rpc/mcp/rag/tool_retriever.h \
- /home/ubuntu/ai/mcp/mcp_client/include/agent_rpc/mcp/rag/embedding_service.h \
- /home/ubuntu/ai/mcp/mcp_client/include/agent_rpc/mcp/rag/embedding_cache.h \
+ /home/shirley/share/mcp/mcp_client/include/agent_rpc/mcp/rag/tool_retriever.h \
+ /home/shirley/share/mcp/mcp_client/include/agent_rpc/mcp/rag/embedding_service.h \
+ /home/shirley/share/mcp/mcp_client/include/agent_rpc/mcp/rag/embedding_cache.h \
  /usr/include/c++/13/list /usr/include/c++/13/bits/stl_list.h \
  /usr/include/c++/13/bits/list.tcc \
- /home/ubuntu/ai/mcp/mcp_client/include/agent_rpc/mcp/rag/vector_index.h \
+ /home/shirley/share/mcp/mcp_client/include/agent_rpc/mcp/rag/vector_index.h \
  /usr/include/nlohmann/json.hpp /usr/include/c++/13/algorithm \
  /usr/include/c++/13/bits/ranges_algo.h \
  /usr/include/c++/13/pstl/glue_algorithm_defs.h \

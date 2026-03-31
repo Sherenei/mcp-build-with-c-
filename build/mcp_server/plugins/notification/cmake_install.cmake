@@ -1,4 +1,4 @@
-# Install script for directory: /home/ubuntu/ai/mcp/mcp_server/plugins/notification
+# Install script for directory: /home/shirley/share/mcp/mcp_server/plugins/notification
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)

@@ -1,5 +1,5 @@
 mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/BacioQuote.cpp.o: \
- /home/ubuntu/ai/mcp/mcp_server/plugins/bacio-quote/BacioQuote.cpp \
+ /home/shirley/share/mcp/mcp_server/plugins/bacio-quote/BacioQuote.cpp \
  /usr/include/stdc-predef.h /usr/include/c++/13/vector \
  /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
@@ -158,8 +158,8 @@ mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/BacioQuote.cpp.o: \
  /usr/include/c++/13/bits/stl_numeric.h \
  /usr/include/c++/13/pstl/glue_numeric_defs.h \
  /usr/include/c++/13/pstl/execution_defs.h \
- /home/ubuntu/ai/mcp/mcp_server/src/interface/PluginAPI.h \
- /home/ubuntu/ai/mcp/mcp_server/include/json.hpp \
+ /home/shirley/share/mcp/mcp_server/src/interface/PluginAPI.h \
+ /home/shirley/share/mcp/mcp_server/include/json.hpp \
  /usr/include/c++/13/algorithm /usr/include/c++/13/bits/stl_algo.h \
  /usr/include/c++/13/bits/algorithmfwd.h \
  /usr/include/c++/13/bits/stl_heap.h \
@@ -278,5 +278,5 @@ mcp_server/plugins/bacio-quote/CMakeFiles/bacio-quote.dir/BacioQuote.cpp.o: \
  /usr/include/c++/13/bits/fs_dir.h /usr/include/c++/13/bits/fs_ops.h \
  /usr/include/c++/13/optional /usr/include/c++/13/ranges \
  /usr/include/c++/13/span /usr/include/c++/13/any \
- /home/ubuntu/ai/mcp/mcp_server/plugins/bacio-quote/../../src/utils/MCPBuilder.h \
- /home/ubuntu/ai/mcp/mcp_server/include/base64.hpp
+ /home/shirley/share/mcp/mcp_server/plugins/bacio-quote/../../src/utils/MCPBuilder.h \
+ /home/shirley/share/mcp/mcp_server/include/base64.hpp

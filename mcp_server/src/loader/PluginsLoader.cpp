@@ -86,6 +86,7 @@ namespace vx::mcp {
         entry.createFunc = (PluginAPI * (*)())GetProcAddress(entry.handle, "CreatePlugin");
         entry.destroyFunc = (void (*)(PluginAPI *))GetProcAddress(entry.handle, "DestroyPlugin");
 #else
+        dlerror(); // Clear any existing error
         entry.handle = dlopen(path.c_str(), RTLD_LAZY);
         if (!entry.handle) {
             LOG(ERROR) << "Failed to load plugin: " << path << " - " << dlerror() << std::endl;

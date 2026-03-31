@@ -43,6 +43,8 @@ int main(int argc, char* argv[]) {
         } else if (arg == "--mcp-server" && i + 1 < argc) {
             config.mcp_server_path = argv[++i];
             config.enable_mcp = true;
+            config.mcp_args.push_back("-p");
+            config.mcp_args.push_back("/home/shirley/share/mcp/build/mcp_server/plugins");
         } else if (arg == "--enable-rag") {
             config.rag_config.enabled = true;
         } else if (arg == "--top-k" && i + 1 < argc) {

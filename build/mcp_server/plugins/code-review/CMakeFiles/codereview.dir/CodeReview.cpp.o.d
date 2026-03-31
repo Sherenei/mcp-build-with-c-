@@ -1,5 +1,5 @@
 mcp_server/plugins/code-review/CMakeFiles/codereview.dir/CodeReview.cpp.o: \
- /home/ubuntu/ai/mcp/mcp_server/plugins/code-review/CodeReview.cpp \
+ /home/shirley/share/mcp/mcp_server/plugins/code-review/CodeReview.cpp \
  /usr/include/stdc-predef.h /usr/include/c++/13/thread \
  /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
@@ -194,8 +194,8 @@ mcp_server/plugins/code-review/CMakeFiles/codereview.dir/CodeReview.cpp.o: \
  /usr/include/x86_64-linux-gnu/bits/semaphore.h \
  /usr/include/c++/13/iostream /usr/include/c++/13/istream \
  /usr/include/c++/13/bits/istream.tcc \
- /home/ubuntu/ai/mcp/mcp_server/src/interface/PluginAPI.h \
- /home/ubuntu/ai/mcp/mcp_server/include/json.hpp \
+ /home/shirley/share/mcp/mcp_server/src/interface/PluginAPI.h \
+ /home/shirley/share/mcp/mcp_server/include/json.hpp \
  /usr/include/c++/13/algorithm /usr/include/c++/13/bits/stl_algo.h \
  /usr/include/c++/13/bits/algorithmfwd.h \
  /usr/include/c++/13/bits/stl_heap.h \

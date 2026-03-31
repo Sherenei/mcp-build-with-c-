@@ -1,5 +1,5 @@
 mcp_server/CMakeFiles/mcp_server.dir/src/server/Server.cpp.o: \
- /home/ubuntu/ai/mcp/mcp_server/src/server/Server.cpp \
+ /home/shirley/share/mcp/mcp_server/src/server/Server.cpp \
  /usr/include/stdc-predef.h /usr/include/c++/13/iostream \
  /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
@@ -156,7 +156,7 @@ mcp_server/CMakeFiles/mcp_server.dir/src/server/Server.cpp.o: \
  /usr/include/c++/13/bits/ostream.tcc /usr/include/c++/13/istream \
  /usr/include/c++/13/bits/istream.tcc /usr/include/c++/13/utility \
  /usr/include/c++/13/bits/stl_relops.h \
- /home/ubuntu/ai/mcp/mcp_server/src/server/Server.h \
+ /home/shirley/share/mcp/mcp_server/src/server/Server.h \
  /usr/include/c++/13/memory /usr/include/c++/13/bits/stl_tempbuf.h \
  /usr/include/c++/13/bits/stl_uninitialized.h \
  /usr/include/c++/13/bits/stl_raw_storage_iter.h \
@@ -218,11 +218,11 @@ mcp_server/CMakeFiles/mcp_server.dir/src/server/Server.cpp.o: \
  /usr/include/x86_64-linux-gnu/bits/semaphore.h \
  /usr/include/c++/13/condition_variable \
  /usr/include/c++/13/bits/unique_lock.h \
- /home/ubuntu/ai/mcp/mcp_server/src/interface/ITransport.h \
+ /home/shirley/share/mcp/mcp_server/src/interface/ITransport.h \
  /usr/include/c++/13/future /usr/include/c++/13/mutex \
  /usr/include/c++/13/bits/atomic_futex.h \
  /usr/include/c++/13/bits/std_function.h \
- /home/ubuntu/ai/mcp/mcp_server/include/json.hpp \
+ /home/shirley/share/mcp/mcp_server/include/json.hpp \
  /usr/include/c++/13/algorithm /usr/include/c++/13/bits/stl_algo.h \
  /usr/include/c++/13/bits/algorithmfwd.h \
  /usr/include/c++/13/bits/uniform_int_dist.h \
@@ -288,7 +288,7 @@ mcp_server/CMakeFiles/mcp_server.dir/src/server/Server.cpp.o: \
  /usr/include/c++/13/span /usr/include/c++/13/numeric \
  /usr/include/c++/13/bits/stl_numeric.h \
  /usr/include/c++/13/pstl/glue_numeric_defs.h /usr/include/c++/13/any \
- /home/ubuntu/ai/mcp/mcp_server/libs_tier_01/aixlog-1.5.0/include/aixlog.hpp \
+ /home/shirley/share/mcp/mcp_server/libs_tier_01/aixlog-1.5.0/include/aixlog.hpp \
  /usr/include/c++/13/chrono /usr/include/c++/13/bits/chrono_io.h \
  /usr/include/c++/13/format /usr/include/c++/13/charconv \
  /usr/include/c++/13/variant /usr/include/c++/13/fstream \
@@ -297,6 +297,6 @@ mcp_server/CMakeFiles/mcp_server.dir/src/server/Server.cpp.o: \
  /usr/include/c++/13/bits/fstream.tcc /usr/include/syslog.h \
  /usr/include/x86_64-linux-gnu/sys/syslog.h \
  /usr/include/x86_64-linux-gnu/bits/syslog-path.h \
- /home/ubuntu/ai/mcp/build/mcp_server/version.h \
- /home/ubuntu/ai/mcp/mcp_server/src/server/../utils/MCPBuilder.h \
- /home/ubuntu/ai/mcp/mcp_server/include/base64.hpp
+ /home/shirley/share/mcp/build/mcp_server/version.h \
+ /home/shirley/share/mcp/mcp_server/src/server/../utils/MCPBuilder.h \
+ /home/shirley/share/mcp/mcp_server/include/base64.hpp
